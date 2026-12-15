@@ -41,9 +41,10 @@
       "family": "Blues · Soul · Funk",
       "price": "Desde 11 €",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb5a3cb680942550df5e19d9e0",
       "source": "https://quehacer.madrid/events/serie-zerocoma-y-arialle-friends",
-      "ticketSearch": "ZEROCOMA ARIALLE Clamores Madrid enero 2027"
+      "ticketSearch": "ZEROCOMA ARIALLE Clamores Madrid enero 2027",
+      "imageSource": "https://open.spotify.com/artist/"
     },
     {
       "id": "legrand-20270109",
@@ -84,9 +85,10 @@
       "family": "Rock · Blues · Soul · Funk",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://images.tomaticket.com/eventos/e998660-entradas-noisys-tempo-club-madrid",
       "source": "https://tempoclub.es/conciertos/",
-      "ticketSearch": "The Noisys Tempo Club Madrid 16 enero 2027"
+      "ticketSearch": "The Noisys Tempo Club Madrid 16 enero 2027",
+      "imageSource": "https://www.tomaticket.es/es-es/entradas-noisys-tempo-club-madrid"
     },
     {
       "id": "clarence-20270122",
@@ -666,9 +668,10 @@
       "family": "Soul",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://ventaoficial.es/wp-content/uploads/vo-fotos/el-sonido-de-motown-madrid-febrero-2027-476b2db770f0690ccced7d7ffb29e166.webp",
       "source": "https://www.giggy.es/madrid/conciertos/soul",
-      "ticketSearch": "El Sonido de Motown Teatro Alcalá Madrid 2027-02-22 entradas"
+      "ticketSearch": "El Sonido de Motown Teatro Alcalá Madrid 2027-02-22 entradas",
+      "imageSource": "https://www.moonwrecords.com/portfolio/el-sonido-de-motown/"
     },
     {
       "id": "butcherbrown-20270307",
