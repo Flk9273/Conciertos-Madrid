@@ -5,11 +5,16 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 p=ROOT/'outputs/events.json'; data=json.loads(p.read_text())
 today=date.today(); end=today+timedelta(days=120)
-# Mantiene solo la ventana móvil, deduplica por artista/fecha/sala.
+# Excluye eventos de Navidad y Reyes, y mantiene la ventana móvil sin duplicados.
+holiday_terms=('christmas','navidad','noche de reyes','reyes magos','pre-uvas','santos inocentes','fin de año','nochebuena','año nuevo')
+excluded_ids={'matina-20261218','gospel-20261220'}
+def is_holiday(e):
+ text=' '.join((e.get('artist',''),e.get('source',''))).casefold()
+ return e.get('id') in excluded_ids or 'navidadmadrid.com' in text or any(term in text for term in holiday_terms)
 seen=set(); items=[]
 for e in data['events']:
  d=date.fromisoformat(e['date']); key=(e['artist'].casefold(),e['date'],e['venue'].casefold())
- if today<=d<=end and key not in seen: items.append(e); seen.add(key)
+ if today<=d<=end and key not in seen and not is_holiday(e): items.append(e); seen.add(key)
 data['events']=items; data['updated']=today.isoformat(); p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 def fold(line, limit=75):
  out=[]; cur=''
