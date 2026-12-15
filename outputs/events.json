@@ -11,9 +11,10 @@
       "family": "Blues · Soul",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=240&q=80",
+      "image": "https://img.planomato.com/planimage1/blue-poison_20261206_101940.jpg",
       "source": "https://www.planomato.com/es/madrid/p/blue-poison-the-fade-out-air-blues-sala-clamores",
-      "ticketSearch": "Blue Poison The Fade Out Air Blues Clamores Madrid enero 2027 entradas"
+      "ticketSearch": "Blue Poison The Fade Out Air Blues Clamores Madrid enero 2027 entradas",
+      "imageSource": "https://www.planomato.com/es/madrid/p/blue-poison-the-fade-out-air-blues-sala-clamores"
     },
     {
       "id": "combo-20270103",
@@ -25,9 +26,10 @@
       "family": "Rock · Blues · Soul · Funk",
       "price": "Gratis",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=240&q=80",
+      "image": "https://imagenes.elpais.com/resizer/v2/NMAE3XK5CVGA5KQ2BUT7UWZMZI.jpg?auth=b39508d2ce4eced3762a47cad474b2d7590c4d7df681f61c8d74124ee9b9d6b4&height=1103&smart=true&width=1960",
       "source": "https://www.navidadmadrid.com/",
-      "ticketSearch": "Combo Paradiso Madrid 3 enero 2027 entradas"
+      "ticketSearch": "Combo Paradiso Madrid 3 enero 2027 entradas",
+      "imageSource": "https://elpais.com/espana/madrid/2021-05-18/combo-paradiso-escapismo-luminoso-para-tiempos-de-congoja.html"
     },
     {
       "id": "zero-20270109",
@@ -95,9 +97,10 @@
       "family": "Soul · Funk",
       "price": "17 € + gastos",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=240&q=80",
+      "image": "https://static.wixstatic.com/media/7f9364_4db2ff0f52834e6da1c38272178ff748~mv2.jpg/v1/fit/w_695%2Ch_464%2Cq_90%2Cenc_avif%2Cquality_auto/7f9364_4db2ff0f52834e6da1c38272178ff748~mv2.jpg",
       "source": "https://salaclamores.es/eventos/clarence-bekker-band-soul-funk-clamores-madrid-viernes-22-enero-2027-concierto-live-music-clamores",
-      "ticketSearch": "Clarence Bekker Band Clamores 22 enero 2027 entradas"
+      "ticketSearch": "Clarence Bekker Band Clamores 22 enero 2027 entradas",
+      "imageSource": "https://www.clarencebekker.com/"
     },
     {
       "id": "smooth-20270123",
@@ -109,9 +112,10 @@
       "family": "Ska · Reggae",
       "price": "10 €",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=240&q=80",
+      "image": "https://f4.bcbits.com/img/0001084140_10.jpg",
       "source": "https://quientoca.es/concierto/6115-smooth-beans",
-      "ticketSearch": "Smooth Beans Fun House Madrid 23 enero 2027 entradas"
+      "ticketSearch": "Smooth Beans Fun House Madrid 23 enero 2027 entradas",
+      "imageSource": "https://liquidatormusic.bandcamp.com/album/keep-talking"
     },
     {
       "id": "piano-20261217",
@@ -123,9 +127,10 @@
       "family": "Jazz",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://www.elcafedelaopera.com/wp-content/uploads/2025/03/Noches-de-Piano-Jazz.jpg",
       "source": "https://www.lasgafasdemike.com/conciertos/madrid/jazz-blues",
-      "ticketSearch": "Piano Jazz Café de la Ópera Café de la Ópera Madrid 2026-12-17 entradas"
+      "ticketSearch": "Piano Jazz Café de la Ópera Café de la Ópera Madrid 2026-12-17 entradas",
+      "imageSource": "https://www.elcafedelaopera.com/en/proposals/"
     },
     {
       "id": "loschicos-20261218",
@@ -137,9 +142,10 @@
       "family": "Rock · Garage",
       "price": "18 € anticipada / 22 € taquilla",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://uh.gsstatic.es/sfAttachPlugin/social/3571039.jpg",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
-      "ticketSearch": "Los Chicos + The Oddballs + Johnny Casino Fun House Madrid 2026-12-18 entradas"
+      "ticketSearch": "Los Chicos + The Oddballs + Johnny Casino Fun House Madrid 2026-12-18 entradas",
+      "imageSource": "https://www.ultimahora.es/ocio/conciertos/concierto-chicos-movida.html"
     },
     {
       "id": "matina-20261218",
@@ -151,9 +157,10 @@
       "family": "Soul · Gospel",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://imagenes.eldebate.com/files/new_main_image/files/fp/uploads/2024/11/15/673728b76e351.r_d.1119-565-6250.jpeg",
       "source": "https://www.giggy.es/madrid/conciertos/soul",
-      "ticketSearch": "Matina y Gospel Basílica Hispanoamericana de la Merced Madrid 2026-12-18 entradas"
+      "ticketSearch": "Matina y Gospel Basílica Hispanoamericana de la Merced Madrid 2026-12-18 entradas",
+      "imageSource": "https://www.eldebate.com/religion/catolicos/20241115/coro-gospel-da-concierto-benefico-boadilla-monte-favor-vida-no-nacidos_245200.html"
     },
     {
       "id": "capitan-20261219",
@@ -179,9 +186,10 @@
       "family": "Rock · Garage · Punk",
       "price": "18 € anticipada / 22 € taquilla",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://uh.gsstatic.es/sfAttachPlugin/social/3571039.jpg",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
-      "ticketSearch": "Los Chicos + Discípulos de Dionisos + Johnny Casino Fun House Madrid 2026-12-19 entradas"
+      "ticketSearch": "Los Chicos + Discípulos de Dionisos + Johnny Casino Fun House Madrid 2026-12-19 entradas",
+      "imageSource": "https://www.ultimahora.es/ocio/conciertos/concierto-chicos-movida.html"
     },
     {
       "id": "porretas-20261219",
@@ -193,9 +201,10 @@
       "family": "Rock · Punk",
       "price": "25,30 €",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://imagenes.heraldo.es/files/image_990_556/uploads/imagenes/2015/02/05/_porretasnonosimpo16680048_ec392407.jpg",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
-      "ticketSearch": "Porretas La Riviera Madrid 2026-12-19 entradas"
+      "ticketSearch": "Porretas La Riviera Madrid 2026-12-19 entradas",
+      "imageSource": "https://www.heraldo.es/noticias/ocio-y-cultura/2015/02/05/porretas-no-nos-importaria-ser-la-musica-de-podemos-487484.html"
     },
     {
       "id": "gospel-20261220",
@@ -207,9 +216,10 @@
       "family": "Soul · Gospel",
       "price": "Gratis",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2022/11/29/CoroGospeldeMadrid-U80035486727Mki-1200x630%40abc.jpg",
       "source": "https://clubgre2jazz.com/es/agenda/madrid/soul-funk/",
-      "ticketSearch": "Concierto Gospel Parroquia San Federico Madrid 2026-12-20 entradas"
+      "ticketSearch": "Concierto Gospel Parroquia San Federico Madrid 2026-12-20 entradas",
+      "imageSource": "https://www.abc.es/espana/madrid/navidad-canta-baila-20221130142024-nt.html"
     },
     {
       "id": "donny-20261220",
@@ -221,9 +231,10 @@
       "family": "Soul · Funk",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://www.giggy.es/madrid/conciertos/soul",
       "source": "https://www.giggy.es/madrid/conciertos/soul",
-      "ticketSearch": "Donny’s Black Shoes: Songs in the Key of Life Café Berlín Madrid 2026-12-20 entradas"
+      "ticketSearch": "Donny’s Black Shoes: Songs in the Key of Life Café Berlín Madrid 2026-12-20 entradas",
+      "imageSource": "https://www.giggy.es/madrid/conciertos/soul"
     },
     {
       "id": "piano-20261220",
@@ -235,9 +246,10 @@
       "family": "Jazz",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://www.elcafedelaopera.com/wp-content/uploads/2025/03/Noches-de-Piano-Jazz.jpg",
       "source": "https://www.lasgafasdemike.com/conciertos/madrid/jazz-blues",
-      "ticketSearch": "Piano Jazz Café de la Ópera Café de la Ópera Madrid 2026-12-20 entradas"
+      "ticketSearch": "Piano Jazz Café de la Ópera Café de la Ópera Madrid 2026-12-20 entradas",
+      "imageSource": "https://www.elcafedelaopera.com/en/proposals/"
     },
     {
       "id": "yodiablo-20261223",
@@ -249,9 +261,10 @@
       "family": "Rock · Garage",
       "price": "13,48 €",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://f4.bcbits.com/img/0039661557_10.jpg",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
-      "ticketSearch": "Yo Diablo El Sol Madrid 2026-12-23 entradas"
+      "ticketSearch": "Yo Diablo El Sol Madrid 2026-12-23 entradas",
+      "imageSource": "https://yodiablo.bandcamp.com/music"
     },
     {
       "id": "betta-20261223",
@@ -263,9 +276,10 @@
       "family": "Soul",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/aab83078-563b-4b52-ab76-3945604d5505_16-9-discover-aspect-ratio_default_1227374.jpg",
       "source": "https://clubgre2jazz.com/es/agenda/madrid/soul-funk/",
-      "ticketSearch": "Betta Berodia Soul Christmas Café Central Ateneo Madrid 2026-12-23 entradas"
+      "ticketSearch": "Betta Berodia Soul Christmas Café Central Ateneo Madrid 2026-12-23 entradas",
+      "imageSource": "https://www.diariodeibiza.es/ocio/2023/06/01/minigira-en-ibiza-sensacion-escena-blues-88143147.html"
     },
     {
       "id": "betta-20261225",
@@ -277,9 +291,10 @@
       "family": "Soul",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/aab83078-563b-4b52-ab76-3945604d5505_16-9-discover-aspect-ratio_default_1227374.jpg",
       "source": "https://clubgre2jazz.com/es/agenda/madrid/soul-funk/",
-      "ticketSearch": "Betta Berodia Soul Christmas Café Central Ateneo Madrid 2026-12-25 entradas"
+      "ticketSearch": "Betta Berodia Soul Christmas Café Central Ateneo Madrid 2026-12-25 entradas",
+      "imageSource": "https://www.diariodeibiza.es/ocio/2023/06/01/minigira-en-ibiza-sensacion-escena-blues-88143147.html"
     },
     {
       "id": "musicinaction-20261226",
@@ -291,9 +306,10 @@
       "family": "Soul · Gospel",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://www.navidadmadrid.com/uploads/media/evento_galeria/cropped/6778f8b9e5358b63bd471c9529579ac1.jpg",
       "source": "https://clubgre2jazz.com/es/agenda/madrid/soul-funk/",
-      "ticketSearch": "Music In Action: Concierto de Navidad Centro Dotacional Arganzuela Madrid 2026-12-26 entradas"
+      "ticketSearch": "Music In Action: Concierto de Navidad Centro Dotacional Arganzuela Madrid 2026-12-26 entradas",
+      "imageSource": "https://www.navidadmadrid.com/en/event/madrid-navidad-de-encuentro/music-in-action"
     },
     {
       "id": "newrb-20261227",
@@ -305,9 +321,10 @@
       "family": "Soul · R&B · Jazz",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://www.giggy.es/madrid/conciertos/soul",
       "source": "https://www.giggy.es/madrid/conciertos/soul",
-      "ticketSearch": "The New R&B Collective Plays George Benson Tempo Club Madrid 2026-12-27 entradas"
+      "ticketSearch": "The New R&B Collective Plays George Benson Tempo Club Madrid 2026-12-27 entradas",
+      "imageSource": "https://www.giggy.es/madrid/conciertos/soul"
     },
     {
       "id": "piano-20261227",
@@ -319,9 +336,10 @@
       "family": "Jazz",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://www.elcafedelaopera.com/wp-content/uploads/2025/03/Noches-de-Piano-Jazz.jpg",
       "source": "https://www.lasgafasdemike.com/conciertos/madrid/jazz-blues",
-      "ticketSearch": "Piano Jazz Café de la Ópera Café de la Ópera Madrid 2026-12-27 entradas"
+      "ticketSearch": "Piano Jazz Café de la Ópera Café de la Ópera Madrid 2026-12-27 entradas",
+      "imageSource": "https://www.elcafedelaopera.com/en/proposals/"
     },
     {
       "id": "sexmuseum-20270102",
@@ -333,9 +351,10 @@
       "family": "Rock · Garage",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebd9c0374c6a02a0332fa45461",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
-      "ticketSearch": "Sex Museum El Sol Madrid 2027-01-02 entradas"
+      "ticketSearch": "Sex Museum El Sol Madrid 2027-01-02 entradas",
+      "imageSource": "https://open.spotify.com/artist/7t4zojf27RqShp6ry89Rm0"
     },
     {
       "id": "sixvice-20270103",
@@ -361,9 +380,10 @@
       "family": "Rock · Indie",
       "price": "38–40 €",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://artmusicagency.es/images/noticias/carolina-durante.jpg",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
-      "ticketSearch": "Carolina Durante Movistar Arena Madrid 2027-01-08 entradas"
+      "ticketSearch": "Carolina Durante Movistar Arena Madrid 2027-01-08 entradas",
+      "imageSource": "https://artmusicagency.es/noticia/672/la-gira-cuatro-chavales-de-carolina-durante-llega-a-gal"
     },
     {
       "id": "howlin-20270109",
@@ -375,9 +395,10 @@
       "family": "Rock · Rockabilly",
       "price": "12 € anticipada / 15 € taquilla",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://cdn.wegow.com/media/artists/howlin-ramblers/howlin-ramblers-1649239824.558606.1780x720.jpeg?background=undefined&fit=undefined&format=jpeg&height=576&quality=60&width=2048",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
-      "ticketSearch": "Howlin Ramblers Fun House Madrid 2027-01-09 entradas"
+      "ticketSearch": "Howlin Ramblers Fun House Madrid 2027-01-09 entradas",
+      "imageSource": "https://www.wegow.com/es/artistas/howlin-ramblers"
     },
     {
       "id": "piano-20270114",
@@ -389,9 +410,10 @@
       "family": "Jazz",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://www.elcafedelaopera.com/wp-content/uploads/2025/03/Noches-de-Piano-Jazz.jpg",
       "source": "https://www.lasgafasdemike.com/conciertos/madrid/jazz-blues",
-      "ticketSearch": "Piano Jazz Café de la Ópera Café de la Ópera Madrid 2027-01-14 entradas"
+      "ticketSearch": "Piano Jazz Café de la Ópera Café de la Ópera Madrid 2027-01-14 entradas",
+      "imageSource": "https://www.elcafedelaopera.com/en/proposals/"
     },
     {
       "id": "piano-20270117",
@@ -403,9 +425,10 @@
       "family": "Jazz",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://www.elcafedelaopera.com/wp-content/uploads/2025/03/Noches-de-Piano-Jazz.jpg",
       "source": "https://www.lasgafasdemike.com/conciertos/madrid/jazz-blues",
-      "ticketSearch": "Piano Jazz Café de la Ópera Café de la Ópera Madrid 2027-01-17 entradas"
+      "ticketSearch": "Piano Jazz Café de la Ópera Café de la Ópera Madrid 2027-01-17 entradas",
+      "imageSource": "https://www.elcafedelaopera.com/en/proposals/"
     },
     {
       "id": "marvin-20270117",
@@ -417,9 +440,10 @@
       "family": "Soul",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://concerts50.com/uploads/artist/88/21/the-jazz-room-tributo-al-soul/original_image/the-jazz-room-tributo-al-soul.jpg?v=bz87bj7q",
       "source": "https://clubgre2jazz.com/es/agenda/madrid/soul-funk/",
-      "ticketSearch": "The Jazz Room: Tribute to Marvin Gaye Café Berlín Madrid 2027-01-17 entradas"
+      "ticketSearch": "The Jazz Room: Tribute to Marvin Gaye Café Berlín Madrid 2027-01-17 entradas",
+      "imageSource": "https://concerts50.com/es/show/the-jazz-room-tributo-al-soul-in-madrid-tickets-may-31-2026"
     },
     {
       "id": "piano-20270121",
@@ -431,9 +455,10 @@
       "family": "Jazz",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://www.elcafedelaopera.com/wp-content/uploads/2025/03/Noches-de-Piano-Jazz.jpg",
       "source": "https://www.lasgafasdemike.com/conciertos/madrid/jazz-blues",
-      "ticketSearch": "Piano Jazz Café de la Ópera Café de la Ópera Madrid 2027-01-21 entradas"
+      "ticketSearch": "Piano Jazz Café de la Ópera Café de la Ópera Madrid 2027-01-21 entradas",
+      "imageSource": "https://www.elcafedelaopera.com/en/proposals/"
     },
     {
       "id": "balthvs-20270120",
@@ -445,9 +470,10 @@
       "family": "Funk · Soul",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://f4.bcbits.com/img/0045441894_10.jpg",
       "source": "https://clubgre2jazz.com/es/agenda/madrid/soul-funk/",
-      "ticketSearch": "BALTHVS Sala Villanos Madrid 2027-01-20 entradas"
+      "ticketSearch": "BALTHVS Sala Villanos Madrid 2027-01-20 entradas",
+      "imageSource": "https://balthvs.bandcamp.com/album/transmutations"
     },
     {
       "id": "enemies-20270123",
@@ -459,9 +485,10 @@
       "family": "Rock · Post-punk",
       "price": "33 €",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://lafonoteca.net/wp-content/uploads/2008/04/Los_Enemigos.jpeg",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
-      "ticketSearch": "Los Enemigos La Riviera Madrid 2027-01-23 entradas"
+      "ticketSearch": "Los Enemigos La Riviera Madrid 2027-01-23 entradas",
+      "imageSource": "https://lafonoteca.net/grupo/los-enemigos/"
     },
     {
       "id": "soulift-20270130",
@@ -473,9 +500,10 @@
       "family": "Soul · Blues",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://mutick.com/img/eventos/7cbd7081-45bb-4b2c-936b-77f9afb69b89/7cbd7081-45bb-4b2c-936b-77f9afb69b89_portada.jpg",
       "source": "https://www.giggy.es/madrid/conciertos/soul",
-      "ticketSearch": "Soulift Tempo Club Madrid 2027-01-30 entradas"
+      "ticketSearch": "Soulift Tempo Club Madrid 2027-01-30 entradas",
+      "imageSource": "https://mutick.com/e/soulift-tempo-club-madrid"
     },
     {
       "id": "fito-20270130",
@@ -487,9 +515,10 @@
       "family": "Rock · Blues",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/13/f0/71/13f071b6-398b-6b1b-7e74-20bc11602b1e/mza_7557869338736368485.jpg/1200x630cw.png",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
-      "ticketSearch": "Fito & Fitipaldis Teatro Circo Price Madrid 2027-01-30 entradas"
+      "ticketSearch": "Fito & Fitipaldis Teatro Circo Price Madrid 2027-01-30 entradas",
+      "imageSource": "https://music.apple.com/us/artist/fito-y-fitipaldis/40792840"
     },
     {
       "id": "fito-20270131",
@@ -501,9 +530,10 @@
       "family": "Rock · Blues",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/13/f0/71/13f071b6-398b-6b1b-7e74-20bc11602b1e/mza_7557869338736368485.jpg/1200x630cw.png",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
-      "ticketSearch": "Fito & Fitipaldis Teatro Circo Price Madrid 2027-01-31 entradas"
+      "ticketSearch": "Fito & Fitipaldis Teatro Circo Price Madrid 2027-01-31 entradas",
+      "imageSource": "https://music.apple.com/us/artist/fito-y-fitipaldis/40792840"
     },
     {
       "id": "fito-20270202",
@@ -515,9 +545,10 @@
       "family": "Rock · Blues",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/13/f0/71/13f071b6-398b-6b1b-7e74-20bc11602b1e/mza_7557869338736368485.jpg/1200x630cw.png",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
-      "ticketSearch": "Fito & Fitipaldis Teatro Circo Price Madrid 2027-02-02 entradas"
+      "ticketSearch": "Fito & Fitipaldis Teatro Circo Price Madrid 2027-02-02 entradas",
+      "imageSource": "https://music.apple.com/us/artist/fito-y-fitipaldis/40792840"
     },
     {
       "id": "fito-20270203",
@@ -529,9 +560,10 @@
       "family": "Rock · Blues",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/13/f0/71/13f071b6-398b-6b1b-7e74-20bc11602b1e/mza_7557869338736368485.jpg/1200x630cw.png",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
-      "ticketSearch": "Fito & Fitipaldis Teatro Circo Price Madrid 2027-02-03 entradas"
+      "ticketSearch": "Fito & Fitipaldis Teatro Circo Price Madrid 2027-02-03 entradas",
+      "imageSource": "https://music.apple.com/us/artist/fito-y-fitipaldis/40792840"
     },
     {
       "id": "puñodragon-20270207",
@@ -543,9 +575,10 @@
       "family": "Rock · Indie",
       "price": "27,50 €",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb287ea6818af8455ab875c411",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-rock-alternativo",
-      "ticketSearch": "Puño Dragón La Riviera Madrid 2027-02-07 entradas"
+      "ticketSearch": "Puño Dragón La Riviera Madrid 2027-02-07 entradas",
+      "imageSource": "https://open.spotify.com/intl-es/artist/0y2duNe3eRERelKB3su9UK"
     },
     {
       "id": "mujeres-20270211",
@@ -557,9 +590,10 @@
       "family": "Rock · Garage · Indie",
       "price": "22,05 €",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://media.timeout.com/images/106386160/image.webp",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
-      "ticketSearch": "Mujeres La Riviera Madrid 2027-02-11 entradas"
+      "ticketSearch": "Mujeres La Riviera Madrid 2027-02-11 entradas",
+      "imageSource": "https://www.timeout.es/barcelona/es/noticias/mujeres-no-solo-se-trata-de-la-cultura-del-sold-out-sino-de-la-barbaridad-que-se-paga-por-las-entradas-de-conciertos-032026"
     },
     {
       "id": "jacobbanks-20270214",
@@ -571,9 +605,10 @@
       "family": "Soul · R&B",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://images.universal-music.de/img/assets/451/451275/992/720/jacob-banks-2017-frontal-.jpg",
       "source": "https://www.giggy.es/madrid/conciertos/soul",
-      "ticketSearch": "Jacob Banks La Riviera Madrid 2027-02-14 entradas"
+      "ticketSearch": "Jacob Banks La Riviera Madrid 2027-02-14 entradas",
+      "imageSource": "https://www.universal-music.de/jacob-banks/news/duerfen-wir-vorstellen-soul-saenger-jacob-banks-und-sein-emotionaler-song-unknown-to-you-245666"
     },
     {
       "id": "seunkuti-20270215",
@@ -585,9 +620,10 @@
       "family": "Funk",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://image.api.sportal365.com/process/smp-images-production/pulse.ng/26072024/1cb95d3c-ebff-451a-8d99-83c836f0f268?operations=autocrop%281200%3A630%29",
       "source": "https://www.giggy.es/madrid/conciertos/soul",
-      "ticketSearch": "Seun Kuti Sala Villanos Madrid 2027-02-15 entradas"
+      "ticketSearch": "Seun Kuti Sala Villanos Madrid 2027-02-15 entradas",
+      "imageSource": "https://www.pulse.ng/story/revelation-has-made-it-clear-that-africans-wont-make-heaven-seun-kuti-2024092617134856842"
     },
     {
       "id": "nastys-20270213",
@@ -599,9 +635,10 @@
       "family": "Rock · Garage · Punk",
       "price": "16,69 €",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://i.scdn.co/image/ab6761610000e5eb8bdf13bb5ab75f58be6071b1",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
-      "ticketSearch": "Los Nastys Copérnico Madrid 2027-02-13 entradas"
+      "ticketSearch": "Los Nastys Copérnico Madrid 2027-02-13 entradas",
+      "imageSource": "https://open.spotify.com/artist/69A2sqnfhejKPYM4BGlrc7"
     },
     {
       "id": "dirtyhoney-20270226",
@@ -613,9 +650,10 @@
       "family": "Rock · Blues",
       "price": "28 €",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://static.wixstatic.com/media/5b0691_ff70c70ed6a34828ae94c98d370e63af~mv2.jpg/v1/crop/x_0%2Cy_107%2Cw_5472%2Ch_3434/fill/w_980%2Ch_615%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_auto/DanielPrakopcyk-_65I7856.jpg",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-rock-alternativo",
-      "ticketSearch": "Dirty Honey Sala Mon Live Madrid 2027-02-26 entradas"
+      "ticketSearch": "Dirty Honey Sala Mon Live Madrid 2027-02-26 entradas",
+      "imageSource": "https://www.dirtyhoney.com/"
     },
     {
       "id": "motown-20270222",
@@ -641,9 +679,10 @@
       "family": "Jazz · Funk · Soul",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://downbeat.com/images/news/_full/Butcher_Brown_by_Jacky_Flav_copy.jpg",
       "source": "https://quientoca.es/",
-      "ticketSearch": "Butcher Brown Sala Villanos Madrid 2027-03-07 entradas"
+      "ticketSearch": "Butcher Brown Sala Villanos Madrid 2027-03-07 entradas",
+      "imageSource": "https://downbeat.com/news/detail/blindfold-test-butcher-brown"
     },
     {
       "id": "warning-20270309",
@@ -655,9 +694,10 @@
       "family": "Rock · Indie",
       "price": "51 €",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://s3.eu-central-1.amazonaws.com/images.jacksonlive.es/upload/artists/4x3/101941721243187.jpg",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-rock-alternativo",
-      "ticketSearch": "The Warning Palacio Vistalegre Madrid 2027-03-09 entradas"
+      "ticketSearch": "The Warning Palacio Vistalegre Madrid 2027-03-09 entradas",
+      "imageSource": "https://www.jacksonlive.es/a/the-warning"
     },
     {
       "id": "royalblood-20270309",
@@ -669,9 +709,10 @@
       "family": "Rock · Garage",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://d94thh4m1x8qv.cloudfront.net/eyJidWNrZXQiOiJkaXktbWFnYXppbmUiLCJrZXkiOiJkL2RpeS9BcnRpc3RzL1IvUm95YWwtQmxvb2QvUm95YWxfQmxvb2RfMjAxNDA1MzBfMjA0OHgxMzY1XzAxLmpwZyIsImVkaXRzIjp7ImpwZWciOnsicXVhbGl0eSI6MTAwLCJwcm9ncmVzc2l2ZSI6dHJ1ZSwidHJlbGxpc1F1YW50aXNhdGlvbiI6dHJ1ZSwib3ZlcnNob290RGVyaW5nIjp0cnVlLCJvcHRpbWl6ZVNjaGFycCI6dHJ1ZX19",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-rock-alternativo",
-      "ticketSearch": "Royal Blood La Riviera Madrid 2027-03-09 entradas"
+      "ticketSearch": "Royal Blood La Riviera Madrid 2027-03-09 entradas",
+      "imageSource": "https://diymag.com/news/royal-blood-new-debut-album-interview"
     },
     {
       "id": "zeamays-20270313",
@@ -683,9 +724,10 @@
       "family": "Rock · Indie",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://i.scdn.co/image/ab6761610000e5ebb0ee4ca533383bda7f39f2b8",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-rock-alternativo",
-      "ticketSearch": "Zea Mays El Sol Madrid 2027-03-13 entradas"
+      "ticketSearch": "Zea Mays El Sol Madrid 2027-03-13 entradas",
+      "imageSource": "https://open.spotify.com/artist/00NQwUnyEhXRMG7i0N5UIv"
     },
     {
       "id": "kaleo-20270314",
@@ -697,9 +739,10 @@
       "family": "Rock · Blues",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://coffeeandshugar.com/content/images/size/w1200/2021/04/Kaleo---press2---Alexandra-Valenti---HR.jpg",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-rock-alternativo",
-      "ticketSearch": "Kaleo Live Las Ventas Madrid 2027-03-14 entradas"
+      "ticketSearch": "Kaleo Live Las Ventas Madrid 2027-03-14 entradas",
+      "imageSource": "https://coffeeandshugar.com/album-review-kaleo-surface-sounds/"
     },
     {
       "id": "acontrablues-20270319",
@@ -711,9 +754,10 @@
       "family": "Blues · Rock · Soul",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://estaticos-cdn.prensaiberica.es/clip/3d620e7a-4d78-452d-ae11-d6200cb895d2_16-9-discover-aspect-ratio_default_0.jpg",
       "source": "https://clubgre2jazz.com/es/agenda/madrid/soul-funk/",
-      "ticketSearch": "A Contra Blues: 20º aniversario Clamores Madrid 2027-03-19 entradas"
+      "ticketSearch": "A Contra Blues: 20º aniversario Clamores Madrid 2027-03-19 entradas",
+      "imageSource": "https://www.elperiodico.com/es/ocio-y-cultura/20240314/a-contra-blues-18-anos-capturando-publico-entrevista-99419345"
     },
     {
       "id": "vargas-20270319",
@@ -725,9 +769,10 @@
       "family": "Blues · Rock",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://www.granadaesnoticia.com/ficheros/ficheros/202201/imagen29821_0_original.jpg",
       "source": "https://quientoca.es/",
-      "ticketSearch": "Vargas Blues Band Sala Villanos Madrid 2027-03-19 entradas"
+      "ticketSearch": "Vargas Blues Band Sala Villanos Madrid 2027-03-19 entradas",
+      "imageSource": "https://www.granadaesnoticia.com/cultura/la-vargas-blues-band-prepara-la-presentacion-de-su-album-back-in-memphis-en-directo"
     },
     {
       "id": "marvin-20270321",
@@ -739,9 +784,10 @@
       "family": "Soul",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://concerts50.com/uploads/artist/88/21/the-jazz-room-tributo-al-soul/original_image/the-jazz-room-tributo-al-soul.jpg?v=bz87bj7q",
       "source": "https://clubgre2jazz.com/es/agenda/madrid/soul-funk/",
-      "ticketSearch": "The Jazz Room: Tribute to Marvin Gaye Café Berlín Madrid 2027-03-21 entradas"
+      "ticketSearch": "The Jazz Room: Tribute to Marvin Gaye Café Berlín Madrid 2027-03-21 entradas",
+      "imageSource": "https://concerts50.com/es/show/the-jazz-room-tributo-al-soul-in-madrid-tickets-may-31-2026"
     },
     {
       "id": "anaiis-20270309",
@@ -753,9 +799,10 @@
       "family": "Soul · R&B",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://media.jazzapedia.com/portraits/anaiis.jpg",
       "source": "https://www.giggy.es/madrid/conciertos/soul",
-      "ticketSearch": "anaiis Sala Villanos Madrid 2027-03-09 entradas"
+      "ticketSearch": "anaiis Sala Villanos Madrid 2027-03-09 entradas",
+      "imageSource": "https://www.jazzapedia.com/artists/anaiis"
     },
     {
       "id": "wasabicru-20270403",
@@ -767,9 +814,10 @@
       "family": "Soul · Funk",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://images.squarespace-cdn.com/content/v1/67ba36e7e099914bf7f2a976/2507fa44-6675-4cb5-8fbc-e273f9195ecf/WASABI%2Bweb.jpg",
       "source": "https://www.giggy.es/madrid/conciertos/soul",
-      "ticketSearch": "Wasabi Cru Tempo Club Madrid 2027-04-03 entradas"
+      "ticketSearch": "Wasabi Cru Tempo Club Madrid 2027-04-03 entradas",
+      "imageSource": "https://www.enclavedeagua.com/wasabi-cru"
     },
     {
       "id": "palayeroyale-20270405",
@@ -781,9 +829,10 @@
       "family": "Rock · Garage",
       "price": "36,50 €",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://townsquare.media/site/366/files/2019/10/Palaye-Royale.jpg?a=t&format=natural&h=0&q=89&s=0&w=1200&zc=1",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-rock-alternativo",
-      "ticketSearch": "Palaye Royale La Riviera Madrid 2027-04-05 entradas"
+      "ticketSearch": "Palaye Royale La Riviera Madrid 2027-04-05 entradas",
+      "imageSource": "https://loudwire.com/palaye-royale-hang-on-to-yourself-video-lyrics/"
     },
     {
       "id": "nextmovement-20270409",
@@ -795,9 +844,10 @@
       "family": "Soul · Funk",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://f4.bcbits.com/img/a3072759977_16.jpg",
       "source": "https://www.giggy.es/madrid/conciertos/soul",
-      "ticketSearch": "The Next Movement Tempo Club Madrid 2027-04-09 entradas"
+      "ticketSearch": "The Next Movement Tempo Club Madrid 2027-04-09 entradas",
+      "imageSource": "https://nextmovement.bandcamp.com/track/tear-the-roof-off"
     },
     {
       "id": "gocactus-20270410",
@@ -809,9 +859,10 @@
       "family": "Rock · Garage",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://cultura.cervantes.es/SSAA/ImgSharepoint.ashx?UniqueId=421ccc33-abda-49cc-a75e-b7ed1d4e6df7",
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
-      "ticketSearch": "Go Cactus El Sol Madrid 2027-04-10 entradas"
+      "ticketSearch": "Go Cactus El Sol Madrid 2027-04-10 entradas",
+      "imageSource": "https://cultura.cervantes.es/manchester/es/go-cactus/151547"
     }
   ]
 }
