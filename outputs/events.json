@@ -2,18 +2,88 @@
   "updated": "2026-12-15",
   "events": [
     {
+      "id": "bluepoison-20270102",
+      "artist": "Blue Poison + The Fade Out + Air Blues",
+      "date": "2027-01-02",
+      "time": "",
+      "venue": "Sala Clamores",
+      "genre": "Blues · soul · americana",
+      "family": "Blues · Soul",
+      "price": "Consultar fuente",
+      "status": "",
+      "image": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=240&q=80",
+      "source": "https://www.planomato.com/es/madrid/p/blue-poison-the-fade-out-air-blues-sala-clamores",
+      "ticketSearch": "Blue Poison The Fade Out Air Blues Clamores Madrid enero 2027 entradas"
+    },
+    {
+      "id": "combo-20270103",
+      "artist": "Combo Paradiso",
+      "date": "2027-01-03",
+      "time": "13:30",
+      "venue": "Plaza de los Carros",
+      "genre": "Rock · soul · R&B · funk",
+      "family": "Rock · Blues · Soul · Funk",
+      "price": "Gratis",
+      "status": "",
+      "image": "https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=240&q=80",
+      "source": "https://www.navidadmadrid.com/",
+      "ticketSearch": "Combo Paradiso Madrid 3 enero 2027 entradas"
+    },
+    {
       "id": "zero-20270109",
       "artist": "ZEROCOMA + ARIALLE & Friends",
       "date": "2027-01-09",
       "time": "17:30",
       "venue": "Sala Clamores",
-      "genre": "Blues rock / soul / funk",
+      "genre": "Blues rock · soul · funk",
       "family": "Blues · Soul · Funk",
-      "price": "Desde 10 €",
+      "price": "Desde 11 €",
       "status": "",
       "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
-      "source": "https://salaclamores.es/eventos/zerocoma-arialle-friends",
-      "ticketSearch": "ZEROCOMA ARIALLE Madrid 9 enero 2027 entradas"
+      "source": "https://quehacer.madrid/events/serie-zerocoma-y-arialle-friends",
+      "ticketSearch": "ZEROCOMA ARIALLE Clamores Madrid enero 2027"
+    },
+    {
+      "id": "legrand-20270109",
+      "artist": "Le Grand Miercoles + The Hi-Hats",
+      "date": "2027-01-09",
+      "time": "20:30",
+      "venue": "Fun House",
+      "genre": "Surf · ska · rocksteady · reggae",
+      "family": "Ska · Reggae",
+      "price": "12 € anticipada / 14 € taquilla",
+      "status": "",
+      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "source": "https://www.funhousemusicbar.com/conciertos/le-grand-miercoles-the-hi-hats/",
+      "ticketSearch": "Le Grand Miercoles The Hi-Hats Fun House Madrid 9 enero 2027"
+    },
+    {
+      "id": "redcactus-20270115",
+      "artist": "Red Cactus",
+      "date": "2027-01-15",
+      "time": "22:00",
+      "venue": "Tempo Club",
+      "genre": "Soul rock · blues · hard rock",
+      "family": "Rock · Blues · Soul",
+      "price": "Consultar fuente",
+      "status": "",
+      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "source": "https://tempoclub.es/conciertos/",
+      "ticketSearch": "Red Cactus Tempo Club Madrid 15 enero 2027"
+    },
+    {
+      "id": "noisys-20270116",
+      "artist": "The Noisys",
+      "date": "2027-01-16",
+      "time": "22:00",
+      "venue": "Tempo Club",
+      "genre": "Rock · soul · R&B · funk",
+      "family": "Rock · Blues · Soul · Funk",
+      "price": "Consultar fuente",
+      "status": "",
+      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "source": "https://tempoclub.es/conciertos/",
+      "ticketSearch": "The Noisys Tempo Club Madrid 16 enero 2027"
     },
     {
       "id": "clarence-20270122",
@@ -42,34 +112,6 @@
       "image": "https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=240&q=80",
       "source": "https://quientoca.es/concierto/6115-smooth-beans",
       "ticketSearch": "Smooth Beans Fun House Madrid 23 enero 2027 entradas"
-    },
-    {
-      "id": "bluepoison-20270102",
-      "artist": "Blue Poison + The Fade Out + Air Blues",
-      "date": "2027-01-02",
-      "time": "",
-      "venue": "Sala Clamores",
-      "genre": "Blues · soul · americana",
-      "family": "Blues · Soul",
-      "price": "Consultar fuente",
-      "status": "",
-      "image": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=240&q=80",
-      "source": "https://www.planomato.com/es/madrid/p/blue-poison-the-fade-out-air-blues-sala-clamores",
-      "ticketSearch": "Blue Poison The Fade Out Air Blues Clamores Madrid enero 2027 entradas"
-    },
-    {
-      "id": "combo-20270103",
-      "artist": "Combo Paradiso",
-      "date": "2027-01-03",
-      "time": "13:30",
-      "venue": "Plaza de los Carros",
-      "genre": "Rock · soul · R&B · funk",
-      "family": "Rock · Blues · Soul · Funk",
-      "price": "Gratis",
-      "status": "",
-      "image": "https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=240&q=80",
-      "source": "https://www.navidadmadrid.com/",
-      "ticketSearch": "Combo Paradiso Madrid 3 enero 2027 entradas"
     }
   ]
 }
