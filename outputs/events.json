@@ -55,9 +55,10 @@
       "family": "Ska · Reggae",
       "price": "12 € anticipada / 14 € taquilla",
       "status": "",
-      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "image": "https://condenadofanzine.com/wp-content/uploads/2018/02/le-grand-miercoles-madrid.jpg",
       "source": "https://www.funhousemusicbar.com/conciertos/le-grand-miercoles-the-hi-hats/",
-      "ticketSearch": "Le Grand Miercoles The Hi-Hats Fun House Madrid 9 enero 2027"
+      "ticketSearch": "Le Grand Miercoles The Hi-Hats Fun House Madrid 9 enero 2027",
+      "imageSource": "https://condenadofanzine.com/2018/02/07/le-grand-miercoles-rock-palace/"
     },
     {
       "id": "redcactus-20270115",
@@ -231,10 +232,10 @@
       "family": "Soul · Funk",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://www.giggy.es/madrid/conciertos/soul",
+      "image": "https://www.nab.org/documents/newsroom/photos/041813_Wonder_Steve_hi.jpg",
       "source": "https://www.giggy.es/madrid/conciertos/soul",
       "ticketSearch": "Donny’s Black Shoes: Songs in the Key of Life Café Berlín Madrid 2026-12-20 entradas",
-      "imageSource": "https://www.giggy.es/madrid/conciertos/soul"
+      "imageSource": "https://nab.org/documents/newsroom/pressRelease.asp?id=2946"
     },
     {
       "id": "piano-20261220",
@@ -321,10 +322,10 @@
       "family": "Soul · R&B · Jazz",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://www.giggy.es/madrid/conciertos/soul",
+      "image": "https://i.guim.co.uk/img/media/dbf1627d0d8943d8a76cd44b98c32c102d1984ff/0_141_1238_743/master/1238.jpg?auto=format&fit=crop&height=1200&quality=85&s=838ef84dbaf8ce5b25d90de9a401dd4f&width=1200",
       "source": "https://www.giggy.es/madrid/conciertos/soul",
       "ticketSearch": "The New R&B Collective Plays George Benson Tempo Club Madrid 2026-12-27 entradas",
-      "imageSource": "https://www.giggy.es/madrid/conciertos/soul"
+      "imageSource": "https://www.theguardian.com/music/2022/may/09/george-benson-honest-playlist"
     },
     {
       "id": "piano-20261227",
