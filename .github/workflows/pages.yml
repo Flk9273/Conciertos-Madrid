@@ -18,12 +18,19 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
+      - name: Descargar contenido del sitio
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPOSITORY: ${{ github.repository }}
+          GH_REF: ${{ github.ref_name }}
+        run: |
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$GH_REPOSITORY/zipball/$GH_REF" -o /tmp/site.zip
+          mkdir -p /tmp/source /tmp/pages
+          unzip -q /tmp/site.zip -d /tmp/source
+          cp -R /tmp/source/*/outputs/. /tmp/pages/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: outputs
+          path: /tmp/pages
       - id: deployment
         uses: actions/deploy-pages@v4
