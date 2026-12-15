@@ -7,7 +7,7 @@ X-WR-CALNAME:Madrid en vivo
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:bluepoison-20270102@madridenvivo
-DTSTAMP:20261215T164621Z
+DTSTAMP:20261215T172525Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Blue Poison + The Fade Out + Air Blues
@@ -17,7 +17,7 @@ DESCRIPTION:Blues · soul · americana · https://www.planomato.com/es/madr
 END:VEVENT
 BEGIN:VEVENT
 UID:combo-20270103@madridenvivo
-DTSTAMP:20261215T164621Z
+DTSTAMP:20261215T172525Z
 DTSTART:20270103T133000
 DTEND:20270103T153000
 X-WR-TIMEZONE:Europe/Madrid
@@ -27,7 +27,7 @@ DESCRIPTION:Rock · soul · R&B · funk · https://www.navidadmadrid.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:zero-20270109@madridenvivo
-DTSTAMP:20261215T164621Z
+DTSTAMP:20261215T172525Z
 DTSTART:20270109T173000
 DTEND:20270109T193000
 X-WR-TIMEZONE:Europe/Madrid
@@ -38,7 +38,7 @@ DESCRIPTION:Blues rock · soul · funk · https://quehacer.madrid/events/se
 END:VEVENT
 BEGIN:VEVENT
 UID:legrand-20270109@madridenvivo
-DTSTAMP:20261215T164621Z
+DTSTAMP:20261215T172525Z
 DTSTART:20270109T203000
 DTEND:20270109T223000
 X-WR-TIMEZONE:Europe/Madrid
@@ -49,7 +49,7 @@ DESCRIPTION:Surf · ska · rocksteady · reggae · https://www.funhousemusi
 END:VEVENT
 BEGIN:VEVENT
 UID:redcactus-20270115@madridenvivo
-DTSTAMP:20261215T164621Z
+DTSTAMP:20261215T172525Z
 DTSTART:20270115T220000
 DTEND:20270116T000000
 X-WR-TIMEZONE:Europe/Madrid
@@ -60,7 +60,7 @@ DESCRIPTION:Soul rock · blues · hard rock · https://tempoclub.es/concier
 END:VEVENT
 BEGIN:VEVENT
 UID:noisys-20270116@madridenvivo
-DTSTAMP:20261215T164621Z
+DTSTAMP:20261215T172525Z
 DTSTART:20270116T220000
 DTEND:20270117T000000
 X-WR-TIMEZONE:Europe/Madrid
@@ -70,7 +70,7 @@ DESCRIPTION:Rock · soul · R&B · funk · https://tempoclub.es/conciertos/
 END:VEVENT
 BEGIN:VEVENT
 UID:clarence-20270122@madridenvivo
-DTSTAMP:20261215T164621Z
+DTSTAMP:20261215T172525Z
 DTSTART:20270122T220000
 DTEND:20270123T000000
 X-WR-TIMEZONE:Europe/Madrid
@@ -82,7 +82,7 @@ DESCRIPTION:Soul & funk · https://salaclamores.es/eventos/clarence-bekker-
 END:VEVENT
 BEGIN:VEVENT
 UID:smooth-20270123@madridenvivo
-DTSTAMP:20261215T164621Z
+DTSTAMP:20261215T172525Z
 DTSTART:20270123T213000
 DTEND:20270123T233000
 X-WR-TIMEZONE:Europe/Madrid
@@ -90,5 +90,542 @@ SUMMARY:Smooth Beans
 LOCATION:Fun House\, Madrid
 DESCRIPTION:Rocksteady · ska · reggae · https://quientoca.es/concierto/6
  115-smooth-beans
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261217@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20261217T190000
+DTEND:20261217T210000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Piano Jazz Café de la Ópera
+LOCATION:Café de la Ópera\, Madrid
+DESCRIPTION:Jazz vocal · piano jazz · https://www.lasgafasdemike.com/conc
+ iertos/madrid/jazz-blues
+END:VEVENT
+BEGIN:VEVENT
+UID:loschicos-20261218@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20261218T210000
+DTEND:20261218T230000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Los Chicos + The Oddballs + Johnny Casino
+LOCATION:Fun House\, Madrid
+DESCRIPTION:Garage rock · rock and roll · https://conciertos.club/madrid/
+ conciertos/estilos/rock-and-roll-garage
+END:VEVENT
+BEGIN:VEVENT
+UID:matina-20261218@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20261218T210000
+DTEND:20261218T230000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Matina y Gospel
+LOCATION:Basílica Hispanoamericana de la Merced\, Madrid
+DESCRIPTION:Gospel · soul · https://www.giggy.es/madrid/conciertos/soul
+END:VEVENT
+BEGIN:VEVENT
+UID:capitan-20261219@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20261219T123000
+DTEND:20261219T143000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Capitán Entresijos + TzeTze + Eh\, Mertxe!
+LOCATION:Fun House\, Madrid
+DESCRIPTION:Garage rock · punk rock · https://conciertos.club/madrid/conc
+ iertos/estilos/rock-and-roll-garage
+END:VEVENT
+BEGIN:VEVENT
+UID:loschicos-20261219@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20261219T210000
+DTEND:20261219T230000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Los Chicos + Discípulos de Dionisos + Johnny Casino
+LOCATION:Fun House\, Madrid
+DESCRIPTION:Garage rock · punk rock · https://conciertos.club/madrid/conc
+ iertos/estilos/rock-and-roll-garage
+END:VEVENT
+BEGIN:VEVENT
+UID:porretas-20261219@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20261219T210000
+DTEND:20261219T230000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Porretas
+LOCATION:La Riviera\, Madrid
+DESCRIPTION:Punk rock · rock urbano · https://conciertos.club/madrid/conc
+ iertos/estilos/rock-and-roll-garage
+END:VEVENT
+BEGIN:VEVENT
+UID:gospel-20261220@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20261220T190000
+DTEND:20261220T210000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Concierto Gospel
+LOCATION:Parroquia San Federico\, Madrid
+DESCRIPTION:Gospel · soul · https://clubgre2jazz.com/es/agenda/madrid/sou
+ l-funk/
+END:VEVENT
+BEGIN:VEVENT
+UID:donny-20261220@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20261220T180000
+DTEND:20261220T200000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Donny’s Black Shoes: Songs in the Key of Life
+LOCATION:Café Berlín\, Madrid
+DESCRIPTION:Soul · funk · https://www.giggy.es/madrid/conciertos/soul
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261220@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20261220T190000
+DTEND:20261220T210000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Piano Jazz Café de la Ópera
+LOCATION:Café de la Ópera\, Madrid
+DESCRIPTION:Jazz vocal · piano jazz · https://www.lasgafasdemike.com/conc
+ iertos/madrid/jazz-blues
+END:VEVENT
+BEGIN:VEVENT
+UID:yodiablo-20261223@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20261223T203000
+DTEND:20261223T223000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Yo Diablo
+LOCATION:El Sol\, Madrid
+DESCRIPTION:Rock and roll · garage rock · https://conciertos.club/madrid/
+ conciertos/estilos/rock-and-roll-garage
+END:VEVENT
+BEGIN:VEVENT
+UID:betta-20261223@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20261223T200000
+DTEND:20261223T220000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Betta Berodia Soul Christmas
+LOCATION:Café Central Ateneo\, Madrid
+DESCRIPTION:Soul clásico · https://clubgre2jazz.com/es/agenda/madrid/soul
+ -funk/
+END:VEVENT
+BEGIN:VEVENT
+UID:betta-20261225@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20261225T200000
+DTEND:20261225T220000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Betta Berodia Soul Christmas
+LOCATION:Café Central Ateneo\, Madrid
+DESCRIPTION:Soul clásico · https://clubgre2jazz.com/es/agenda/madrid/soul
+ -funk/
+END:VEVENT
+BEGIN:VEVENT
+UID:musicinaction-20261226@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20261226T190000
+DTEND:20261226T210000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Music In Action: Concierto de Navidad
+LOCATION:Centro Dotacional Arganzuela\, Madrid
+DESCRIPTION:Soul · góspel · https://clubgre2jazz.com/es/agenda/madrid/so
+ ul-funk/
+END:VEVENT
+BEGIN:VEVENT
+UID:newrb-20261227@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20261227T200000
+DTEND:20261227T220000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:The New R&B Collective Plays George Benson
+LOCATION:Tempo Club\, Madrid
+DESCRIPTION:R&B · soul · jazz · https://www.giggy.es/madrid/conciertos/s
+ oul
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20261227@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20261227T190000
+DTEND:20261227T210000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Piano Jazz Café de la Ópera
+LOCATION:Café de la Ópera\, Madrid
+DESCRIPTION:Jazz vocal · piano jazz · https://www.lasgafasdemike.com/conc
+ iertos/madrid/jazz-blues
+END:VEVENT
+BEGIN:VEVENT
+UID:sexmuseum-20270102@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270102T210000
+DTEND:20270102T230000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Sex Museum
+LOCATION:El Sol\, Madrid
+DESCRIPTION:Garage rock · rock and roll · https://conciertos.club/madrid/
+ conciertos/estilos/rock-and-roll-garage
+END:VEVENT
+BEGIN:VEVENT
+UID:sixvice-20270103@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270103T130000
+DTEND:20270103T150000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Six Vice + Rockets Blues Band
+LOCATION:Sala Rockville\, Madrid
+DESCRIPTION:Blues rock · rock and roll · https://www.lasgafasdemike.com/c
+ onciertos/madrid/jazz-blues
+END:VEVENT
+BEGIN:VEVENT
+UID:carolinadurante-20270108@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270108T210000
+DTEND:20270108T230000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Carolina Durante
+LOCATION:Movistar Arena\, Madrid
+DESCRIPTION:Indie rock · https://conciertos.club/madrid/conciertos/estilos
+ /rock-and-roll-garage
+END:VEVENT
+BEGIN:VEVENT
+UID:howlin-20270109@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270109T130000
+DTEND:20270109T150000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Howlin Ramblers
+LOCATION:Fun House\, Madrid
+DESCRIPTION:Rockabilly · rock and roll · https://conciertos.club/madrid/c
+ onciertos/estilos/rock-and-roll-garage
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20270114@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270114T190000
+DTEND:20270114T210000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Piano Jazz Café de la Ópera
+LOCATION:Café de la Ópera\, Madrid
+DESCRIPTION:Jazz vocal · piano jazz · https://www.lasgafasdemike.com/conc
+ iertos/madrid/jazz-blues
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20270117@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270117T190000
+DTEND:20270117T210000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Piano Jazz Café de la Ópera
+LOCATION:Café de la Ópera\, Madrid
+DESCRIPTION:Jazz vocal · piano jazz · https://www.lasgafasdemike.com/conc
+ iertos/madrid/jazz-blues
+END:VEVENT
+BEGIN:VEVENT
+UID:marvin-20270117@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270117T173000
+DTEND:20270117T193000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:The Jazz Room: Tribute to Marvin Gaye
+LOCATION:Café Berlín\, Madrid
+DESCRIPTION:Soul clásico · Motown · https://clubgre2jazz.com/es/agenda/m
+ adrid/soul-funk/
+END:VEVENT
+BEGIN:VEVENT
+UID:piano-20270121@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270121T190000
+DTEND:20270121T210000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Piano Jazz Café de la Ópera
+LOCATION:Café de la Ópera\, Madrid
+DESCRIPTION:Jazz vocal · piano jazz · https://www.lasgafasdemike.com/conc
+ iertos/madrid/jazz-blues
+END:VEVENT
+BEGIN:VEVENT
+UID:balthvs-20270120@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270120T203000
+DTEND:20270120T223000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:BALTHVS
+LOCATION:Sala Villanos\, Madrid
+DESCRIPTION:Funk psicodélico · soul · https://clubgre2jazz.com/es/agenda
+ /madrid/soul-funk/
+END:VEVENT
+BEGIN:VEVENT
+UID:enemies-20270123@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270123T200000
+DTEND:20270123T220000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Los Enemigos
+LOCATION:La Riviera\, Madrid
+DESCRIPTION:Rock · post-punk · https://conciertos.club/madrid/conciertos/
+ estilos/rock-and-roll-garage
+END:VEVENT
+BEGIN:VEVENT
+UID:soulift-20270130@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270130T220000
+DTEND:20270131T000000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Soulift
+LOCATION:Tempo Club\, Madrid
+DESCRIPTION:Soul · blues · https://www.giggy.es/madrid/conciertos/soul
+END:VEVENT
+BEGIN:VEVENT
+UID:fito-20270130@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Fito & Fitipaldis
+LOCATION:Teatro Circo Price\, Madrid
+DESCRIPTION:Rock · blues rock · https://conciertos.club/madrid/conciertos
+ /estilos/rock-and-roll-garage
+END:VEVENT
+BEGIN:VEVENT
+UID:fito-20270131@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Fito & Fitipaldis
+LOCATION:Teatro Circo Price\, Madrid
+DESCRIPTION:Rock · blues rock · https://conciertos.club/madrid/conciertos
+ /estilos/rock-and-roll-garage
+END:VEVENT
+BEGIN:VEVENT
+UID:fito-20270202@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Fito & Fitipaldis
+LOCATION:Teatro Circo Price\, Madrid
+DESCRIPTION:Rock · blues rock · https://conciertos.club/madrid/conciertos
+ /estilos/rock-and-roll-garage
+END:VEVENT
+BEGIN:VEVENT
+UID:fito-20270203@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Fito & Fitipaldis
+LOCATION:Teatro Circo Price\, Madrid
+DESCRIPTION:Rock · blues rock · https://conciertos.club/madrid/conciertos
+ /estilos/rock-and-roll-garage
+END:VEVENT
+BEGIN:VEVENT
+UID:puñodragon-20270207@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270207T200000
+DTEND:20270207T220000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Puño Dragón
+LOCATION:La Riviera\, Madrid
+DESCRIPTION:Rock alternativo · https://conciertos.club/madrid/conciertos/e
+ stilos/rock-rock-alternativo
+END:VEVENT
+BEGIN:VEVENT
+UID:mujeres-20270211@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270211T193000
+DTEND:20270211T213000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Mujeres
+LOCATION:La Riviera\, Madrid
+DESCRIPTION:Garage rock · indie rock · https://conciertos.club/madrid/con
+ ciertos/estilos/rock-and-roll-garage
+END:VEVENT
+BEGIN:VEVENT
+UID:jacobbanks-20270214@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270214T203000
+DTEND:20270214T223000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Jacob Banks
+LOCATION:La Riviera\, Madrid
+DESCRIPTION:Soul · R&B · https://www.giggy.es/madrid/conciertos/soul
+END:VEVENT
+BEGIN:VEVENT
+UID:seunkuti-20270215@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270215T203000
+DTEND:20270215T223000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Seun Kuti
+LOCATION:Sala Villanos\, Madrid
+DESCRIPTION:Afrobeat · funk · https://www.giggy.es/madrid/conciertos/soul
+END:VEVENT
+BEGIN:VEVENT
+UID:nastys-20270213@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270213T200000
+DTEND:20270213T220000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Los Nastys
+LOCATION:Copérnico\, Madrid
+DESCRIPTION:Garage rock · punk rock · https://conciertos.club/madrid/conc
+ iertos/estilos/rock-and-roll-garage
+END:VEVENT
+BEGIN:VEVENT
+UID:dirtyhoney-20270226@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270226T203000
+DTEND:20270226T223000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Dirty Honey
+LOCATION:Sala Mon Live\, Madrid
+DESCRIPTION:Blues rock · hard rock · https://conciertos.club/madrid/conci
+ ertos/estilos/rock-rock-alternativo
+END:VEVENT
+BEGIN:VEVENT
+UID:motown-20270222@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270222T210000
+DTEND:20270222T230000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:El Sonido de Motown
+LOCATION:Teatro Alcalá\, Madrid
+DESCRIPTION:Soul clásico · Motown · https://www.giggy.es/madrid/conciert
+ os/soul
+END:VEVENT
+BEGIN:VEVENT
+UID:butcherbrown-20270307@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270307T203000
+DTEND:20270307T223000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Butcher Brown
+LOCATION:Sala Villanos\, Madrid
+DESCRIPTION:Jazz · funk · soul · https://quientoca.es/
+END:VEVENT
+BEGIN:VEVENT
+UID:warning-20270309@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270309T210000
+DTEND:20270309T230000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:The Warning
+LOCATION:Palacio Vistalegre\, Madrid
+DESCRIPTION:Rock alternativo · https://conciertos.club/madrid/conciertos/e
+ stilos/rock-rock-alternativo
+END:VEVENT
+BEGIN:VEVENT
+UID:royalblood-20270309@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270309T210000
+DTEND:20270309T230000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Royal Blood
+LOCATION:La Riviera\, Madrid
+DESCRIPTION:Rock alternativo · garage rock · https://conciertos.club/madr
+ id/conciertos/estilos/rock-rock-alternativo
+END:VEVENT
+BEGIN:VEVENT
+UID:zeamays-20270313@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270313T210000
+DTEND:20270313T230000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Zea Mays
+LOCATION:El Sol\, Madrid
+DESCRIPTION:Indie rock · https://conciertos.club/madrid/conciertos/estilos
+ /rock-rock-alternativo
+END:VEVENT
+BEGIN:VEVENT
+UID:kaleo-20270314@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270314T210000
+DTEND:20270314T230000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Kaleo
+LOCATION:Live Las Ventas\, Madrid
+DESCRIPTION:Blues rock · roots rock · https://conciertos.club/madrid/conc
+ iertos/estilos/rock-rock-alternativo
+END:VEVENT
+BEGIN:VEVENT
+UID:acontrablues-20270319@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270319T220000
+DTEND:20270320T000000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:A Contra Blues: 20º aniversario
+LOCATION:Clamores\, Madrid
+DESCRIPTION:Blues rock · soul · https://clubgre2jazz.com/es/agenda/madrid
+ /soul-funk/
+END:VEVENT
+BEGIN:VEVENT
+UID:vargas-20270319@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270319T210000
+DTEND:20270319T230000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Vargas Blues Band
+LOCATION:Sala Villanos\, Madrid
+DESCRIPTION:Blues rock · https://quientoca.es/
+END:VEVENT
+BEGIN:VEVENT
+UID:marvin-20270321@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270321T173000
+DTEND:20270321T193000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:The Jazz Room: Tribute to Marvin Gaye
+LOCATION:Café Berlín\, Madrid
+DESCRIPTION:Soul clásico · Motown · https://clubgre2jazz.com/es/agenda/m
+ adrid/soul-funk/
+END:VEVENT
+BEGIN:VEVENT
+UID:anaiis-20270309@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270309T190000
+DTEND:20270309T210000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:anaiis
+LOCATION:Sala Villanos\, Madrid
+DESCRIPTION:R&B alternativo · soul · https://www.giggy.es/madrid/conciert
+ os/soul
+END:VEVENT
+BEGIN:VEVENT
+UID:wasabicru-20270403@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270403T220000
+DTEND:20270404T000000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Wasabi Cru
+LOCATION:Tempo Club\, Madrid
+DESCRIPTION:Soul · funk · https://www.giggy.es/madrid/conciertos/soul
+END:VEVENT
+BEGIN:VEVENT
+UID:palayeroyale-20270405@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270405T210000
+DTEND:20270405T230000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Palaye Royale
+LOCATION:La Riviera\, Madrid
+DESCRIPTION:Rock alternativo · garage rock · https://conciertos.club/madr
+ id/conciertos/estilos/rock-rock-alternativo
+END:VEVENT
+BEGIN:VEVENT
+UID:nextmovement-20270409@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270409T220000
+DTEND:20270410T000000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:The Next Movement
+LOCATION:Tempo Club\, Madrid
+DESCRIPTION:Soul · funk · https://www.giggy.es/madrid/conciertos/soul
+END:VEVENT
+BEGIN:VEVENT
+UID:gocactus-20270410@madridenvivo
+DTSTAMP:20261215T172525Z
+DTSTART:20270410T210000
+DTEND:20270410T230000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Go Cactus
+LOCATION:El Sol\, Madrid
+DESCRIPTION:Garage rock · https://conciertos.club/madrid/conciertos/estilo
+ s/rock-and-roll-garage
 END:VEVENT
 END:VCALENDAR
