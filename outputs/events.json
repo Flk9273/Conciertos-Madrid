@@ -151,21 +151,6 @@
       "imageSource": "https://www.heraldo.es/noticias/ocio-y-cultura/2015/02/05/porretas-no-nos-importaria-ser-la-musica-de-podemos-487484.html"
     },
     {
-      "id": "chuck-ragan-20261219-2230",
-      "artist": "Chuck Ragan",
-      "date": "2026-12-19",
-      "time": "22:30",
-      "venue": "Wurlitzer Ballroom",
-      "genre": "Punk acústico · folk punk",
-      "family": "Rock · Punk",
-      "price": "Agotado",
-      "status": "AGOTADO",
-      "image": "https://fastly-s3.allmusic.com/artist/mn0000120970/400/eKZkDw4yyPl2qjyElxoQ5z6KsMttLlyBmmVTZ6_CLs0%3D.jpg",
-      "source": "https://wurlitzerballroom.com/agenda",
-      "ticketSearch": "Chuck Ragan Wurlitzer Ballroom Madrid 19 diciembre 2026 entradas agotadas",
-      "imageSource": "https://allmusic.com/artist/chuck-ragan-mn0000120970"
-    },
-    {
       "id": "dr-man-20261220",
       "artist": "Dr. Man",
       "date": "2026-12-20",
@@ -209,6 +194,21 @@
       "source": "https://www.lasgafasdemike.com/conciertos/madrid/jazz-blues",
       "ticketSearch": "Piano Jazz Café de la Ópera Café de la Ópera Madrid 2026-12-20 entradas",
       "imageSource": "https://www.elcafedelaopera.com/en/proposals/"
+    },
+    {
+      "id": "peawees-20261220",
+      "artist": "The Peawees",
+      "date": "2026-12-20",
+      "time": "21:00",
+      "venue": "Sala El Sol",
+      "genre": "Punk rock · garage rock · rock and roll",
+      "family": "Rock · Garage · Punk",
+      "price": "16 € anticipada + gastos / 20 € taquilla",
+      "status": "",
+      "image": "https://salaelsol.com/wp-content/uploads/2026/11/peawees.png",
+      "source": "https://salaelsol.com/eventos/peawees/",
+      "ticketSearch": "The Peawees Sala El Sol Madrid 2026-12-20 entradas",
+      "imageSource": "https://salaelsol.com/eventos/peawees/"
     },
     {
       "id": "five-cannons-20261223",
@@ -331,6 +331,21 @@
       "imageSource": "https://www.funhousemusicbar.com/conciertos/"
     },
     {
+      "id": "ultimate-stone-roses-20270101",
+      "artist": "The Ultimate Stone Roses",
+      "date": "2027-01-01",
+      "time": "20:00",
+      "venue": "Sala El Sol",
+      "genre": "Madchester · indie rock · jangle pop",
+      "family": "Rock · Indie",
+      "price": "22 € anticipada + gastos",
+      "status": "",
+      "image": "https://salaelsol.com/wp-content/uploads/2026/04/Madrid_1080x1920.jpg",
+      "source": "https://salaelsol.com/eventos/the-ultimate-stone-roses/",
+      "ticketSearch": "The Ultimate Stone Roses Sala El Sol Madrid 2027-01-01 entradas",
+      "imageSource": "https://salaelsol.com/eventos/the-ultimate-stone-roses/"
+    },
+    {
       "id": "bluepoison-20270102",
       "artist": "Blue Poison + The Fade Out + Air Blues",
       "date": "2027-01-02",
@@ -388,6 +403,21 @@
       "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
       "source": "https://www.lasgafasdemike.com/conciertos/madrid/jazz-blues",
       "ticketSearch": "Six Vice + Rockets Blues Band Sala Rockville Madrid 2027-01-03 entradas"
+    },
+    {
+      "id": "bulo-20270107",
+      "artist": "Bulo",
+      "date": "2027-01-07",
+      "time": "20:30",
+      "venue": "Sala El Sol",
+      "genre": "Rock alternativo · rock",
+      "family": "Rock · Indie",
+      "price": "17 € anticipada + gastos",
+      "status": "",
+      "image": "https://salaelsol.com/wp-content/uploads/2026/11/iv27bulo1sol-salasol-768x768-1.png",
+      "source": "https://salaelsol.com/eventos/bulo-inverfest/",
+      "ticketSearch": "Bulo Sala El Sol Madrid 2027-01-07 entradas",
+      "imageSource": "https://salaelsol.com/eventos/bulo-inverfest/"
     },
     {
       "id": "banda69-credenbeat-20270107",
@@ -525,6 +555,36 @@
       "imageSource": "https://condenadofanzine.com/2018/02/07/le-grand-miercoles-rock-palace/"
     },
     {
+      "id": "crab-apples-agoraphobia-20270110",
+      "artist": "The Crab Apples + Agoraphobia",
+      "date": "2027-01-10",
+      "time": "20:30",
+      "venue": "Sala El Sol",
+      "genre": "Indie rock · rock alternativo · power pop",
+      "family": "Rock · Indie",
+      "price": "15 € anticipada + gastos",
+      "status": "",
+      "image": "https://inverfest.com/wp-content/uploads/2026/11/cropped-The-Crab-Apples-2026-%C2%A9carlaperezvas-1-1-scaled-1-900x1125.jpg",
+      "source": "https://salaelsol.com/eventos/agoraphobia-the-crab-apples-inverfest/",
+      "ticketSearch": "The Crab Apples + Agoraphobia Sala El Sol Madrid 2027-01-10 entradas",
+      "imageSource": "https://salaelsol.com/eventos/agoraphobia-the-crab-apples-inverfest/"
+    },
+    {
+      "id": "cosimo-hot-coals-20270112",
+      "artist": "Cosimo & The Hot Coals",
+      "date": "2027-01-12",
+      "time": "20:00",
+      "venue": "Sala El Sol",
+      "genre": "Jazz · swing · rhythm and blues",
+      "family": "Jazz · Swing",
+      "price": "24,64 €",
+      "status": "",
+      "image": "https://images.unsplash.com/photo-1511192336575-5a79af67a629?auto=format&fit=crop&w=240&q=80",
+      "source": "https://salaelsol.com/events/categories/conciertos/?pno=2",
+      "ticketSearch": "Cosimo & The Hot Coals Sala El Sol Madrid 2027-01-12 entradas",
+      "imageSource": "https://salaelsol.com/events/categories/conciertos/?pno=2"
+    },
+    {
       "id": "piano-20270114",
       "artist": "Piano Jazz Café de la Ópera",
       "date": "2027-01-14",
@@ -538,6 +598,21 @@
       "source": "https://www.lasgafasdemike.com/conciertos/madrid/jazz-blues",
       "ticketSearch": "Piano Jazz Café de la Ópera Café de la Ópera Madrid 2027-01-14 entradas",
       "imageSource": "https://www.elcafedelaopera.com/en/proposals/"
+    },
+    {
+      "id": "casino-dinosaurio-20270114",
+      "artist": "Casino + Dinosaurio Meteorito",
+      "date": "2027-01-14",
+      "time": "20:30",
+      "venue": "Sala El Sol",
+      "genre": "Indie rock · rock alternativo · garage rock",
+      "family": "Rock · Indie · Garage",
+      "price": "4 € anticipada + gastos",
+      "status": "",
+      "image": "https://salaelsol.com/wp-content/uploads/2026/11/ivcasino1sol-salasol-768x768-1.png",
+      "source": "https://salaelsol.com/eventos/casino-dinosaurio-meteorito-inverfest/",
+      "ticketSearch": "Casino + Dinosaurio Meteorito Sala El Sol Madrid 2027-01-14 entradas",
+      "imageSource": "https://salaelsol.com/eventos/casino-dinosaurio-meteorito-inverfest/"
     },
     {
       "id": "motosierras-deltornados-20270115",
@@ -614,6 +689,36 @@
       "imageSource": "https://www.elcafedelaopera.com/en/proposals/"
     },
     {
+      "id": "dynamite-shakers-20270119",
+      "artist": "Dynamite Shakers",
+      "date": "2027-01-19",
+      "time": "20:00",
+      "venue": "Sala El Sol",
+      "genre": "Garage rock · rock and roll · punk rock",
+      "family": "Rock · Garage · Punk",
+      "price": "22 € anticipada + gastos / 27 € taquilla",
+      "status": "",
+      "image": "https://salaelsol.com/wp-content/uploads/2026/11/DYNAMITE-SHAKERS-en-Madrid.jpeg",
+      "source": "https://salaelsol.com/eventos/dynamite-shakers/",
+      "ticketSearch": "Dynamite Shakers Sala El Sol Madrid 2027-01-19 entradas",
+      "imageSource": "https://salaelsol.com/eventos/dynamite-shakers/"
+    },
+    {
+      "id": "pink-stones-restos-20270120",
+      "artist": "The Pink Stones + Restos",
+      "date": "2027-01-20",
+      "time": "20:00",
+      "venue": "Sala El Sol",
+      "genre": "Americana · roots rock · country rock",
+      "family": "Rock · Roots",
+      "price": "25 € anticipada + gastos",
+      "status": "",
+      "image": "https://salaelsol.com/wp-content/uploads/2026/11/pink.avif",
+      "source": "https://salaelsol.com/eventos/the-pink-stones-restos/",
+      "ticketSearch": "The Pink Stones + Restos Sala El Sol Madrid 2027-01-20 entradas",
+      "imageSource": "https://salaelsol.com/eventos/the-pink-stones-restos/"
+    },
+    {
       "id": "balthvs-20270120",
       "artist": "BALTHVS",
       "date": "2027-01-20",
@@ -644,6 +749,21 @@
       "imageSource": "https://www.elcafedelaopera.com/en/proposals/"
     },
     {
+      "id": "german-salto-20270121",
+      "artist": "Germán Salto",
+      "date": "2027-01-21",
+      "time": "20:30",
+      "venue": "Sala El Sol",
+      "genre": "Power pop · americana · roots rock",
+      "family": "Rock · Power pop · Roots",
+      "price": "20 € anticipada + gastos",
+      "status": "",
+      "image": "https://salaelsol.com/wp-content/uploads/2026/11/GERMAN-SALTO.jpg",
+      "source": "https://salaelsol.com/eventos/german-salto-inverfest/",
+      "ticketSearch": "Germán Salto Sala El Sol Madrid 2027-01-21 entradas",
+      "imageSource": "https://salaelsol.com/eventos/german-salto-inverfest/"
+    },
+    {
       "id": "clarence-20270122",
       "artist": "Clarence Bekker Band",
       "date": "2027-01-22",
@@ -672,6 +792,21 @@
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
       "ticketSearch": "Los Enemigos La Riviera Madrid 2027-01-23 entradas",
       "imageSource": "https://lafonoteca.net/grupo/los-enemigos/"
+    },
+    {
+      "id": "nat-simons-20270123",
+      "artist": "Nat Simons",
+      "date": "2027-01-23",
+      "time": "20:30",
+      "venue": "Sala El Sol",
+      "genre": "Roots rock · americana · blues rock",
+      "family": "Rock · Roots · Blues",
+      "price": "22 € anticipada + gastos",
+      "status": "",
+      "image": "https://salaelsol.com/wp-content/uploads/2026/11/iv27simons1sol-salasol-768x768-1.png",
+      "source": "https://salaelsol.com/eventos/nat-simons-inverfest/",
+      "ticketSearch": "Nat Simons Sala El Sol Madrid 2027-01-23 entradas",
+      "imageSource": "https://salaelsol.com/eventos/nat-simons-inverfest/"
     },
     {
       "id": "smooth-20270123",
@@ -719,6 +854,21 @@
       "imageSource": "https://www.mobydickclub.com/loskalahari28enero2027.php"
     },
     {
+      "id": "nikis-pradera-20270129",
+      "artist": "Los Nikis de la Pradera",
+      "date": "2027-01-29",
+      "time": "20:30",
+      "venue": "Sala El Sol",
+      "genre": "Punk pop · power pop · rock and roll",
+      "family": "Rock · Punk · Power pop",
+      "price": "22 € anticipada + gastos",
+      "status": "",
+      "image": "https://salaelsol.com/wp-content/uploads/2026/11/iv27nikis1sol-salasol-768x768-1.png",
+      "source": "https://salaelsol.com/eventos/los-nikis-de-la-pradera-inverfest/",
+      "ticketSearch": "Los Nikis de la Pradera Sala El Sol Madrid 2027-01-29 entradas",
+      "imageSource": "https://salaelsol.com/eventos/los-nikis-de-la-pradera-inverfest/"
+    },
+    {
       "id": "valmaseda-ayer-20270129",
       "artist": "Valmaseda + Ayer",
       "date": "2027-01-29",
@@ -762,6 +912,21 @@
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
       "ticketSearch": "Fito & Fitipaldis Teatro Circo Price Madrid 2027-01-30 entradas",
       "imageSource": "https://music.apple.com/us/artist/fito-y-fitipaldis/40792840"
+    },
+    {
+      "id": "prince-daddy-yawners-20270130",
+      "artist": "Prince Daddy & The Hyena + Yawners",
+      "date": "2027-01-30",
+      "time": "19:30",
+      "venue": "Sala El Sol",
+      "genre": "Indie rock · punk rock · emo",
+      "family": "Rock · Indie · Punk",
+      "price": "20 €",
+      "status": "",
+      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "source": "https://salaelsol.com/events/categories/conciertos/?pno=2",
+      "ticketSearch": "Prince Daddy & The Hyena + Yawners Sala El Sol Madrid 2027-01-30 entradas",
+      "imageSource": "https://salaelsol.com/events/categories/conciertos/?pno=2"
     },
     {
       "id": "castor-head-silver-wings-20270130",
@@ -854,6 +1019,21 @@
       "imageSource": "https://open.spotify.com/intl-es/artist/0y2duNe3eRERelKB3su9UK"
     },
     {
+      "id": "steepwater-20270210",
+      "artist": "The Steepwater Band",
+      "date": "2027-02-10",
+      "time": "20:45",
+      "venue": "Sala El Sol",
+      "genre": "Blues rock · roots rock",
+      "family": "Blues · Rock",
+      "price": "Cancelado",
+      "status": "CANCELADO — gira española anulada por el promotor",
+      "image": "https://funhouseproductions.eu/wp-content/uploads/2026/10/The-Steepwater-Band.jpg",
+      "source": "https://www.funhouseproductions.eu/es/the-steepwater-band/proximo-show",
+      "ticketSearch": "The Steepwater Band Sala El Sol Madrid 2027-02-10 entradas",
+      "imageSource": "https://www.funhouseproductions.eu/es/the-steepwater-band/proximo-show"
+    },
+    {
       "id": "mujeres-20270211",
       "artist": "Mujeres",
       "date": "2027-02-11",
@@ -869,6 +1049,21 @@
       "imageSource": "https://www.timeout.es/barcelona/es/noticias/mujeres-no-solo-se-trata-de-la-cultura-del-sold-out-sino-de-la-barbaridad-que-se-paga-por-las-entradas-de-conciertos-032026"
     },
     {
+      "id": "ultimo-vecino-20270212",
+      "artist": "El Último Vecino",
+      "date": "2027-02-12",
+      "time": "20:00",
+      "venue": "Sala El Sol",
+      "genre": "Post-punk · new wave · indie rock",
+      "family": "Rock · Post-punk · New wave",
+      "price": "18,92 €",
+      "status": "",
+      "image": "https://salaelsol.com/wp-content/uploads/2026/10/EUV.avif",
+      "source": "https://salaelsol.com/eventos/el-ultimo-vecino-mazo/",
+      "ticketSearch": "El Último Vecino Sala El Sol Madrid 2027-02-12 entradas",
+      "imageSource": "https://salaelsol.com/eventos/el-ultimo-vecino-mazo/"
+    },
+    {
       "id": "nastys-20270213",
       "artist": "Los Nastys",
       "date": "2027-02-13",
@@ -882,6 +1077,21 @@
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
       "ticketSearch": "Los Nastys Copérnico Madrid 2027-02-13 entradas",
       "imageSource": "https://open.spotify.com/artist/69A2sqnfhejKPYM4BGlrc7"
+    },
+    {
+      "id": "negativos-20270213",
+      "artist": "Los Negativos",
+      "date": "2027-02-13",
+      "time": "21:00",
+      "venue": "Sala El Sol",
+      "genre": "Power pop · jangle pop · mod revival",
+      "family": "Rock · Power pop · Indie",
+      "price": "25,30 €",
+      "status": "",
+      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "source": "https://cervezencuando.com/comprar-entradas/los-negativos-sala-el-sol-madrid/",
+      "ticketSearch": "Los Negativos Sala El Sol Madrid 2027-02-13 entradas",
+      "imageSource": "https://cervezencuando.com/comprar-entradas/los-negativos-sala-el-sol-madrid/"
     },
     {
       "id": "jacobbanks-20270214",
@@ -987,6 +1197,21 @@
       "source": "https://www.giggy.es/madrid/conciertos/soul",
       "ticketSearch": "El Sonido de Motown Teatro Alcalá Madrid 2027-02-22 entradas",
       "imageSource": "https://www.moonwrecords.com/portfolio/el-sonido-de-motown/"
+    },
+    {
+      "id": "winona-riders-20270223",
+      "artist": "Winona Riders",
+      "date": "2027-02-23",
+      "time": "20:00",
+      "venue": "Sala El Sol",
+      "genre": "Garage rock · rock psicodélico · krautrock",
+      "family": "Rock · Garage · Indie",
+      "price": "19,90 €",
+      "status": "",
+      "image": "https://salaelsol.com/wp-content/uploads/2025/08/WebBaja_62A6195.webp",
+      "source": "https://www.esmadrid.com/agenda/winona-riders-sala-sol",
+      "ticketSearch": "Winona Riders Sala El Sol Madrid 2027-02-23 entradas",
+      "imageSource": "https://www.esmadrid.com/agenda/winona-riders-sala-sol"
     },
     {
       "id": "dirtyhoney-20270226",
@@ -1154,6 +1379,21 @@
       "imageSource": "https://concerts50.com/es/show/the-jazz-room-tributo-al-soul-in-madrid-tickets-may-31-2026"
     },
     {
+      "id": "las-edades-dificiles-20270402",
+      "artist": "Las Edades Difíciles",
+      "date": "2027-04-02",
+      "time": "20:30",
+      "venue": "Sala El Sol",
+      "genre": "Indie rock · rock alternativo · americana",
+      "family": "Rock · Indie · Roots",
+      "price": "13 € anticipada + gastos",
+      "status": "",
+      "image": "https://feverup.com/m/852009",
+      "source": "https://salaelsol.com/eventos/las-edades-dificiles/",
+      "ticketSearch": "Las Edades Difíciles Sala El Sol Madrid 2027-04-02 entradas",
+      "imageSource": "https://salaelsol.com/eventos/las-edades-dificiles/"
+    },
+    {
       "id": "wasabicru-20270403",
       "artist": "Wasabi Cru",
       "date": "2027-04-03",
@@ -1212,6 +1452,21 @@
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
       "ticketSearch": "Go Cactus El Sol Madrid 2027-04-10 entradas",
       "imageSource": "https://cultura.cervantes.es/manchester/es/go-cactus/151547"
+    },
+    {
+      "id": "knives-20270414",
+      "artist": "Knives",
+      "date": "2027-04-14",
+      "time": "20:30",
+      "venue": "Sala El Sol",
+      "genre": "Post-punk · noise rock · hardcore",
+      "family": "Rock · Post-punk · Punk",
+      "price": "Consultar fuente oficial",
+      "status": "",
+      "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
+      "source": "https://republico.app/madrid/evento/knives-b773",
+      "ticketSearch": "Knives Sala El Sol Madrid 2027-04-14 entradas",
+      "imageSource": "https://republico.app/madrid/evento/knives-b773"
     }
   ]
 }
