@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Madrid en vivo//Agenda conciertos//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Madrid en vivo
+X-WR-TIMEZONE:Europe/Madrid
+BEGIN:VEVENT
+UID:zero-20270109@madridenvivo
+DTSTAMP:20261215T162226Z
+DTSTART:20270109T173000
+DTEND:20270109T193000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:ZEROCOMA + ARIALLE & Friends
+LOCATION:Sala Clamores\, Madrid
+DESCRIPTION:Blues rock / soul / funk · https://salaclamores.es/eventos/zer
+ ocoma-arialle-friends
+END:VEVENT
+BEGIN:VEVENT
+UID:clarence-20270122@madridenvivo
+DTSTAMP:20261215T162226Z
+DTSTART:20270122T220000
+DTEND:20270123T000000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Clarence Bekker Band
+LOCATION:Sala Clamores\, Madrid
+DESCRIPTION:Soul & funk · https://salaclamores.es/eventos/clarence-bekker-
+ band-soul-funk-clamores-madrid-viernes-22-enero-2027-concierto-live-music-
+ clamores
+END:VEVENT
+BEGIN:VEVENT
+UID:smooth-20270123@madridenvivo
+DTSTAMP:20261215T162226Z
+DTSTART:20270123T213000
+DTEND:20270123T233000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Smooth Beans
+LOCATION:Fun House\, Madrid
+DESCRIPTION:Rocksteady · ska · reggae · https://quientoca.es/concierto/6
+ 115-smooth-beans
+END:VEVENT
+BEGIN:VEVENT
+UID:bluepoison-20270102@madridenvivo
+DTSTAMP:20261215T162226Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Blue Poison + The Fade Out + Air Blues
+LOCATION:Sala Clamores\, Madrid
+DESCRIPTION:Blues · soul · americana · https://www.planomato.com/es/madr
+ id/p/blue-poison-the-fade-out-air-blues-sala-clamores
+END:VEVENT
+BEGIN:VEVENT
+UID:combo-20270103@madridenvivo
+DTSTAMP:20261215T162226Z
+DTSTART:20270103T133000
+DTEND:20270103T153000
+X-WR-TIMEZONE:Europe/Madrid
+SUMMARY:Combo Paradiso
+LOCATION:Plaza de los Carros\, Madrid
+DESCRIPTION:Rock · soul · R&B · funk · https://www.navidadmadrid.com/
+END:VEVENT
+END:VCALENDAR
