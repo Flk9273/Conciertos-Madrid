@@ -2,6 +2,21 @@
   "updated": "2026-12-15",
   "events": [
     {
+      "id": "los-sexys-20261216",
+      "artist": "Los Sexys",
+      "date": "2026-12-16",
+      "time": "21:00",
+      "venue": "Fun House",
+      "genre": "Rock and roll · rhythm and blues · soul",
+      "family": "Rock · Rockabilly · Soul",
+      "price": "10 €",
+      "status": "",
+      "image": "https://www.funhousemusicbar.com/wp-content/uploads/2026/12/Sin-titulo-1-11.jpg",
+      "source": "https://www.funhousemusicbar.com/conciertos/",
+      "ticketSearch": "Los Sexys Fun House Madrid 2026-12-16 entradas",
+      "imageSource": "https://www.funhousemusicbar.com/conciertos/"
+    },
+    {
       "id": "piano-20261217",
       "artist": "Piano Jazz Café de la Ópera",
       "date": "2026-12-17",
@@ -15,6 +30,21 @@
       "source": "https://www.lasgafasdemike.com/conciertos/madrid/jazz-blues",
       "ticketSearch": "Piano Jazz Café de la Ópera Café de la Ópera Madrid 2026-12-17 entradas",
       "imageSource": "https://www.elcafedelaopera.com/en/proposals/"
+    },
+    {
+      "id": "lxs-invitadxs-repuestos-20261217",
+      "artist": "Lxs Invitadxs + Los Repuestos",
+      "date": "2026-12-17",
+      "time": "21:00",
+      "venue": "Fun House",
+      "genre": "Pub rock · punk rock · garage rock",
+      "family": "Rock · Garage · Punk",
+      "price": "10 €",
+      "status": "",
+      "image": "https://www.funhousemusicbar.com/wp-content/uploads/2026/12/REPUESTOS-vs-LXS-INVITADXS-2.jpg",
+      "source": "https://www.funhousemusicbar.com/conciertos/",
+      "ticketSearch": "Lxs Invitadxs + Los Repuestos Fun House Madrid 2026-12-17 entradas",
+      "imageSource": "https://www.funhousemusicbar.com/conciertos/"
     },
     {
       "id": "gibones-rdi-20261218",
@@ -136,6 +166,21 @@
       "imageSource": "https://allmusic.com/artist/chuck-ragan-mn0000120970"
     },
     {
+      "id": "dr-man-20261220",
+      "artist": "Dr. Man",
+      "date": "2026-12-20",
+      "time": "12:30",
+      "venue": "Fun House",
+      "genre": "Indie rock · garage rock",
+      "family": "Rock · Garage · Indie",
+      "price": "Consultar fuente",
+      "status": "",
+      "image": "https://www.funhousemusicbar.com/wp-content/uploads/2026/11/Sin-titulo-1.jpg",
+      "source": "https://www.funhousemusicbar.com/conciertos/",
+      "ticketSearch": "Dr. Man Fun House Madrid 2026-12-20 entradas",
+      "imageSource": "https://www.funhousemusicbar.com/conciertos/"
+    },
+    {
       "id": "donny-20261220",
       "artist": "Donny’s Black Shoes: Songs in the Key of Life",
       "date": "2026-12-20",
@@ -194,6 +239,51 @@
       "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
       "ticketSearch": "Yo Diablo El Sol Madrid 2026-12-23 entradas",
       "imageSource": "https://yodiablo.bandcamp.com/music"
+    },
+    {
+      "id": "frankenstein-20261226-2000",
+      "artist": "Fundación Francisco Frankenstein (primer pase)",
+      "date": "2026-12-26",
+      "time": "20:00",
+      "venue": "Fun House",
+      "genre": "Punk rock · garage · surf rock",
+      "family": "Rock · Garage · Punk",
+      "price": "15 €",
+      "status": "",
+      "image": "https://www.funhousemusicbar.com/wp-content/uploads/2026/12/Sin-titulo-1-1.jpg",
+      "source": "https://www.funhousemusicbar.com/conciertos/",
+      "ticketSearch": "Fundación Francisco Frankenstein (primer pase) Fun House Madrid 2026-12-26 entradas",
+      "imageSource": "https://www.funhousemusicbar.com/conciertos/"
+    },
+    {
+      "id": "frankenstein-20261226-2230",
+      "artist": "Fundación Francisco Frankenstein (segundo pase)",
+      "date": "2026-12-26",
+      "time": "22:30",
+      "venue": "Fun House",
+      "genre": "Punk rock · garage · surf rock",
+      "family": "Rock · Garage · Punk",
+      "price": "15 €",
+      "status": "",
+      "image": "https://www.funhousemusicbar.com/wp-content/uploads/2026/12/Sin-titulo-1-1.jpg",
+      "source": "https://www.funhousemusicbar.com/conciertos/",
+      "ticketSearch": "Fundación Francisco Frankenstein (segundo pase) Fun House Madrid 2026-12-26 entradas",
+      "imageSource": "https://www.funhousemusicbar.com/conciertos/"
+    },
+    {
+      "id": "martin-tn-chsx-20261227",
+      "artist": "Martin TN Solo + CHSX",
+      "date": "2026-12-27",
+      "time": "12:30",
+      "venue": "Fun House",
+      "genre": "Rock · punk · jazz-soul",
+      "family": "Rock · Punk · Soul",
+      "price": "8 €",
+      "status": "",
+      "image": "https://www.funhousemusicbar.com/wp-content/uploads/2026/12/Sin-titulo-1.jpg",
+      "source": "https://www.funhousemusicbar.com/conciertos/",
+      "ticketSearch": "Martin TN Solo + CHSX Fun House Madrid 2026-12-27 entradas",
+      "imageSource": "https://www.funhousemusicbar.com/conciertos/"
     },
     {
       "id": "piano-20261227",
@@ -298,6 +388,21 @@
       "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
       "source": "https://www.lasgafasdemike.com/conciertos/madrid/jazz-blues",
       "ticketSearch": "Six Vice + Rockets Blues Band Sala Rockville Madrid 2027-01-03 entradas"
+    },
+    {
+      "id": "banda69-credenbeat-20270107",
+      "artist": "La Banda del 69 + The CredenBeat",
+      "date": "2027-01-07",
+      "time": "21:00",
+      "venue": "Fun House",
+      "genre": "Rock and roll · roots rock · blues rock",
+      "family": "Rock · Blues",
+      "price": "Consultar fuente",
+      "status": "",
+      "image": "https://www.funhousemusicbar.com/wp-content/uploads/2026/12/Sin-titulo-1-14.jpg",
+      "source": "https://www.funhousemusicbar.com/conciertos/",
+      "ticketSearch": "La Banda del 69 + The CredenBeat Fun House Madrid 2027-01-07 entradas",
+      "imageSource": "https://www.funhousemusicbar.com/conciertos/"
     },
     {
       "id": "captains-20270108",
