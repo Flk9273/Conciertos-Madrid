@@ -47,21 +47,6 @@
       "imageSource": "https://www.ultimahora.es/ocio/conciertos/concierto-chicos-movida.html"
     },
     {
-      "id": "matina-20261218",
-      "artist": "Matina y Gospel",
-      "date": "2026-12-18",
-      "time": "21:00",
-      "venue": "Basílica Hispanoamericana de la Merced",
-      "genre": "Gospel · soul",
-      "family": "Soul · Gospel",
-      "price": "Consultar fuente",
-      "status": "",
-      "image": "https://imagenes.eldebate.com/files/new_main_image/files/fp/uploads/2024/11/15/673728b76e351.r_d.1119-565-6250.jpeg",
-      "source": "https://www.giggy.es/madrid/conciertos/soul",
-      "ticketSearch": "Matina y Gospel Basílica Hispanoamericana de la Merced Madrid 2026-12-18 entradas",
-      "imageSource": "https://www.eldebate.com/religion/catolicos/20241115/coro-gospel-da-concierto-benefico-boadilla-monte-favor-vida-no-nacidos_245200.html"
-    },
-    {
       "id": "capitan-20261219",
       "artist": "Capitán Entresijos + TzeTze + Eh, Mertxe!",
       "date": "2026-12-19",
@@ -164,21 +149,6 @@
       "source": "https://www.giggy.es/madrid/conciertos/soul",
       "ticketSearch": "Donny’s Black Shoes: Songs in the Key of Life Café Berlín Madrid 2026-12-20 entradas",
       "imageSource": "https://nab.org/documents/newsroom/pressRelease.asp?id=2946"
-    },
-    {
-      "id": "gospel-20261220",
-      "artist": "Concierto Gospel",
-      "date": "2026-12-20",
-      "time": "19:00",
-      "venue": "Parroquia San Federico",
-      "genre": "Gospel · soul",
-      "family": "Soul · Gospel",
-      "price": "Gratis",
-      "status": "",
-      "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2022/11/29/CoroGospeldeMadrid-U80035486727Mki-1200x630%40abc.jpg",
-      "source": "https://clubgre2jazz.com/es/agenda/madrid/soul-funk/",
-      "ticketSearch": "Concierto Gospel Parroquia San Federico Madrid 2026-12-20 entradas",
-      "imageSource": "https://www.abc.es/espana/madrid/navidad-canta-baila-20221130142024-nt.html"
     },
     {
       "id": "piano-20261220",
@@ -328,21 +298,6 @@
       "image": "https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=240&q=80",
       "source": "https://www.lasgafasdemike.com/conciertos/madrid/jazz-blues",
       "ticketSearch": "Six Vice + Rockets Blues Band Sala Rockville Madrid 2027-01-03 entradas"
-    },
-    {
-      "id": "combo-20270103",
-      "artist": "Combo Paradiso",
-      "date": "2027-01-03",
-      "time": "13:30",
-      "venue": "Plaza de los Carros",
-      "genre": "Rock · soul · R&B · funk",
-      "family": "Rock · Blues · Soul · Funk",
-      "price": "Gratis",
-      "status": "",
-      "image": "https://imagenes.elpais.com/resizer/v2/NMAE3XK5CVGA5KQ2BUT7UWZMZI.jpg?auth=b39508d2ce4eced3762a47cad474b2d7590c4d7df681f61c8d74124ee9b9d6b4&height=1103&smart=true&width=1960",
-      "source": "https://www.navidadmadrid.com/",
-      "ticketSearch": "Combo Paradiso Madrid 3 enero 2027 entradas",
-      "imageSource": "https://elpais.com/espana/madrid/2021-05-18/combo-paradiso-escapismo-luminoso-para-tiempos-de-congoja.html"
     },
     {
       "id": "captains-20270108",
@@ -893,7 +848,7 @@
       "family": "Rock · Garage · Punk · Rockabilly",
       "price": "25 €",
       "status": "",
-      "image": "https://www.funhousemusicbar.com/wp-content/uploads/2026/12/Sin-titulo-1-10.jpg",
+      "image": "https://www.funhousemusicbar.com/wp-content/uploads/2026/06/270221-Monsters-FH-1080x1350-1.jpg",
       "source": "https://www.themonsters.ch/shows/",
       "ticketSearch": "The Monsters Fun House Madrid 21 febrero 2027 entradas",
       "imageSource": "https://www.funhousemusicbar.com/conciertos/"
@@ -998,7 +953,7 @@
       "family": "Rock · Rockabilly",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://www.funhousemusicbar.com/wp-content/uploads/2026/12/Sin-titulo-1-12.jpg",
+      "image": "https://www.funhousemusicbar.com/wp-content/uploads/2026/11/Sin-titulo-1-17.jpg",
       "source": "https://www.funhousemusicbar.com/conciertos/",
       "ticketSearch": "Brioles Fun House Madrid 13 marzo 2027 entradas",
       "imageSource": "https://www.funhousemusicbar.com/conciertos/"
