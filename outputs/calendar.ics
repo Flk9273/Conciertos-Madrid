@@ -6,85 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Madrid en vivo
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-UID:los-divorciados-20261222@madridenvivo
-DTSTAMP:20261222T090511Z
-DTSTART:20261222T193000Z
-DTEND:20261222T213000Z
-SUMMARY:Los Divorciados
-LOCATION:Fun House\, Madrid
-DESCRIPTION:Rock and roll · 8 € · https://www.funhousemusicbar.com/conc
- iertos/los-divorciados/
-URL:https://www.funhousemusicbar.com/conciertos/los-divorciados/
-END:VEVENT
-BEGIN:VEVENT
-UID:yodiablo-20261223@madridenvivo
-DTSTAMP:20261222T090511Z
-DTSTART:20261223T193000Z
-DTEND:20261223T213000Z
-SUMMARY:Yo Diablo
-LOCATION:El Sol\, Madrid
-DESCRIPTION:Rock and roll · garage rock · 13\,48 € · https://concierto
- s.club/madrid/conciertos/estilos/rock-and-roll-garage
-URL:https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage
-END:VEVENT
-BEGIN:VEVENT
-UID:frankenstein-20261226-2000@madridenvivo
-DTSTAMP:20261222T090511Z
-DTSTART:20261226T190000Z
-DTEND:20261226T210000Z
-SUMMARY:Fundación Francisco Frankenstein (primer pase)
-LOCATION:Fun House\, Madrid
-DESCRIPTION:Punk rock · garage · surf rock · 15 € · https://www.funho
- usemusicbar.com/conciertos/
-URL:https://www.funhousemusicbar.com/conciertos/
-END:VEVENT
-BEGIN:VEVENT
-UID:frankenstein-20261226-2230@madridenvivo
-DTSTAMP:20261222T090511Z
-DTSTART:20261226T213000Z
-DTEND:20261226T233000Z
-SUMMARY:Fundación Francisco Frankenstein (segundo pase)
-LOCATION:Fun House\, Madrid
-DESCRIPTION:Punk rock · garage · surf rock · 15 € · https://www.funho
- usemusicbar.com/conciertos/
-URL:https://www.funhousemusicbar.com/conciertos/
-END:VEVENT
-BEGIN:VEVENT
-UID:martin-tn-chsx-20261227@madridenvivo
-DTSTAMP:20261222T090511Z
-DTSTART:20261227T113000Z
-DTEND:20261227T133000Z
-SUMMARY:Martin TN Solo + CHSX
-LOCATION:Fun House\, Madrid
-DESCRIPTION:Rock · punk · jazz-soul · 8 € · https://www.funhousemusic
- bar.com/conciertos/
-URL:https://www.funhousemusicbar.com/conciertos/
-END:VEVENT
-BEGIN:VEVENT
-UID:piano-20261227@madridenvivo
-DTSTAMP:20261222T090511Z
-DTSTART:20261227T180000Z
-DTEND:20261227T200000Z
-SUMMARY:Piano Jazz Café de la Ópera
-LOCATION:Café de la Ópera\, Madrid
-DESCRIPTION:Jazz vocal · piano jazz · Consultar fuente · https://www.las
- gafasdemike.com/conciertos/madrid/jazz-blues
-URL:https://www.lasgafasdemike.com/conciertos/madrid/jazz-blues
-END:VEVENT
-BEGIN:VEVENT
-UID:newrb-20261227@madridenvivo
-DTSTAMP:20261222T090511Z
-DTSTART:20261227T190000Z
-DTEND:20261227T210000Z
-SUMMARY:The New R&B Collective Plays George Benson
-LOCATION:Tempo Club\, Madrid
-DESCRIPTION:R&B · soul · jazz · Consultar fuente · https://www.giggy.es
- /madrid/conciertos/soul
-URL:https://www.giggy.es/madrid/conciertos/soul
-END:VEVENT
-BEGIN:VEVENT
 UID:fer-cabildo-riffmakers-20261229@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20261229T203000Z
 DTEND:20261229T223000Z
 SUMMARY:Fer Cabildo & Los Riffmakers
@@ -97,7 +20,7 @@ URL:https://ticketandroll.com/evento/fer-cabildo-y-los-riffmakers-fun-house
 END:VEVENT
 BEGIN:VEVENT
 UID:ultimate-stone-roses-20270101@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270101T190000Z
 DTEND:20270101T210000Z
 SUMMARY:The Ultimate Stone Roses
@@ -108,7 +31,7 @@ URL:https://salaelsol.com/eventos/the-ultimate-stone-roses/
 END:VEVENT
 BEGIN:VEVENT
 UID:bluepoison-20270102@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Blue Poison + The Fade Out + Air Blues
@@ -120,7 +43,7 @@ URL:https://www.planomato.com/es/madrid/p/blue-poison-the-fade-out-air-blue
 END:VEVENT
 BEGIN:VEVENT
 UID:la-chica-ayer-20270102@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270102T180000Z
 DTEND:20270102T200000Z
 SUMMARY:La Chica de Ayer
@@ -132,7 +55,7 @@ URL:https://www.mobydickclub.com/lachicadeayer2enero2027.php
 END:VEVENT
 BEGIN:VEVENT
 UID:sexmuseum-20270102@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270102T200000Z
 DTEND:20270102T220000Z
 SUMMARY:Sex Museum
@@ -143,7 +66,7 @@ URL:https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage
 END:VEVENT
 BEGIN:VEVENT
 UID:the-bank-robbers-20270102@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270102T200000Z
 DTEND:20270102T220000Z
 SUMMARY:The Bank Robbers
@@ -154,7 +77,7 @@ URL:https://www.funhousemusicbar.com/conciertos/thebankrobbers/
 END:VEVENT
 BEGIN:VEVENT
 UID:sixvice-20270103@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270103T120000Z
 DTEND:20270103T140000Z
 SUMMARY:Six Vice + Rockets Blues Band
@@ -165,7 +88,7 @@ URL:https://www.lasgafasdemike.com/conciertos/madrid/jazz-blues
 END:VEVENT
 BEGIN:VEVENT
 UID:micky-y-los-colosos-del-ritmo-20270105@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270105T200000Z
 DTEND:20270105T220000Z
 SUMMARY:Micky y los Colosos del Ritmo
@@ -176,7 +99,7 @@ URL:https://www.funhousemusicbar.com/conciertos/micky-y-los-colosos/
 END:VEVENT
 BEGIN:VEVENT
 UID:bulo-20270107@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270107T193000Z
 DTEND:20270107T213000Z
 SUMMARY:Bulo
@@ -187,7 +110,7 @@ URL:https://salaelsol.com/eventos/bulo-inverfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:banda69-credenbeat-20270107@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270107T200000Z
 DTEND:20270107T220000Z
 SUMMARY:La Banda del 69 + The CredenBeat
@@ -198,7 +121,7 @@ URL:https://www.funhousemusicbar.com/conciertos/
 END:VEVENT
 BEGIN:VEVENT
 UID:captains-20270108@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270108T200000Z
 DTEND:20270108T220000Z
 SUMMARY:Captains
@@ -209,7 +132,7 @@ URL:https://wurlitzerballroom.com/concierto/captains-2026-12-08
 END:VEVENT
 BEGIN:VEVENT
 UID:carolinadurante-20270108@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270108T200000Z
 DTEND:20270108T220000Z
 SUMMARY:Carolina Durante
@@ -220,7 +143,7 @@ URL:https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage
 END:VEVENT
 BEGIN:VEVENT
 UID:galileo86-20270108@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270108T200000Z
 DTEND:20270108T220000Z
 SUMMARY:Galileo 86 x ATUVIBI
@@ -231,7 +154,7 @@ URL:https://www.mobydickclub.com/galileo868enero2027.php
 END:VEVENT
 BEGIN:VEVENT
 UID:godino-playa-garufa-20270108@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270108T203000Z
 DTEND:20270108T223000Z
 SUMMARY:Godino y Playa Garufa
@@ -242,7 +165,7 @@ URL:https://www.funhousemusicbar.com/conciertos/
 END:VEVENT
 BEGIN:VEVENT
 UID:howlin-20270109@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270109T120000Z
 DTEND:20270109T140000Z
 SUMMARY:Howlin Ramblers
@@ -254,7 +177,7 @@ URL:https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage
 END:VEVENT
 BEGIN:VEVENT
 UID:zero-20270109@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270109T163000Z
 DTEND:20270109T183000Z
 SUMMARY:ZEROCOMA + ARIALLE & Friends
@@ -265,7 +188,7 @@ URL:https://quehacer.madrid/events/serie-zerocoma-y-arialle-friends
 END:VEVENT
 BEGIN:VEVENT
 UID:cool-beans-20270109@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270109T180000Z
 DTEND:20270109T200000Z
 SUMMARY:Cool Beans
@@ -276,7 +199,7 @@ URL:https://www.mobydickclub.com/coolbeans9enero2027.php
 END:VEVENT
 BEGIN:VEVENT
 UID:legrand-20270109@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270109T193000Z
 DTEND:20270109T213000Z
 SUMMARY:Le Grand Miercoles + The Hi-Hats
@@ -289,7 +212,7 @@ URL:https://www.funhousemusicbar.com/conciertos/le-grand-miercoles-the-hi-h
 END:VEVENT
 BEGIN:VEVENT
 UID:sarria-20270109@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270109T193000Z
 DTEND:20270109T213000Z
 SUMMARY:Sarria
@@ -300,7 +223,7 @@ URL:https://salaelsol.com/eventos/sarria-inverfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:crab-apples-agoraphobia-20270110@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270110T193000Z
 DTEND:20270110T213000Z
 SUMMARY:The Crab Apples + Agoraphobia
@@ -312,7 +235,7 @@ URL:https://salaelsol.com/eventos/agoraphobia-the-crab-apples-inverfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:cosimo-hot-coals-20270112@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270112T190000Z
 DTEND:20270112T210000Z
 SUMMARY:Cosimo & The Hot Coals
@@ -323,7 +246,7 @@ URL:https://salaelsol.com/events/categories/conciertos/?pno=2
 END:VEVENT
 BEGIN:VEVENT
 UID:piano-20270114@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270114T180000Z
 DTEND:20270114T200000Z
 SUMMARY:Piano Jazz Café de la Ópera
@@ -334,7 +257,7 @@ URL:https://www.lasgafasdemike.com/conciertos/madrid/jazz-blues
 END:VEVENT
 BEGIN:VEVENT
 UID:casino-dinosaurio-20270114@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270114T193000Z
 DTEND:20270114T213000Z
 SUMMARY:Casino + Dinosaurio Meteorito
@@ -345,8 +268,19 @@ DESCRIPTION:Indie rock · rock alternativo · garage rock · 4 € anticipa
 URL:https://salaelsol.com/eventos/casino-dinosaurio-meteorito-inverfest/
 END:VEVENT
 BEGIN:VEVENT
+UID:black-maracas-call-me-20270114@madridenvivo
+DTSTAMP:20261228T103925Z
+DTSTART:20270114T193000Z
+DTEND:20270114T213000Z
+SUMMARY:Black Maracas + Call Me
+LOCATION:Fun House\, Madrid
+DESCRIPTION:Garage rock · blues · post-punk · Consultar fuente · https:
+ //www.funhousemusicbar.com/conciertos/black-maracas-call-me/
+URL:https://www.funhousemusicbar.com/conciertos/black-maracas-call-me/
+END:VEVENT
+BEGIN:VEVENT
 UID:motosierras-deltornados-20270115@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270115T193000Z
 DTEND:20270115T213000Z
 SUMMARY:Motosierras + Del Tornados
@@ -357,7 +291,7 @@ URL:https://www.funhousemusicbar.com/conciertos/
 END:VEVENT
 BEGIN:VEVENT
 UID:redcactus-20270115@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270115T210000Z
 DTEND:20270115T230000Z
 SUMMARY:Red Cactus
@@ -368,7 +302,7 @@ URL:https://tempoclub.es/conciertos/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-liquorice-experiment-20270116@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270116T170000Z
 DTEND:20270116T190000Z
 SUMMARY:The Liquorice Experiment
@@ -379,7 +313,7 @@ URL:https://www.funhousemusicbar.com/conciertos/the-liquorice-experiment/
 END:VEVENT
 BEGIN:VEVENT
 UID:radioactivas-navajacuchillo-20270116@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270116T193000Z
 DTEND:20270116T213000Z
 SUMMARY:Radioactivas + Navajacuchillo
@@ -391,7 +325,7 @@ URL:https://www.funhousemusicbar.com/conciertos/radioactivas-navajacuchillo
 END:VEVENT
 BEGIN:VEVENT
 UID:noisys-20270116@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270116T210000Z
 DTEND:20270116T230000Z
 SUMMARY:The Noisys
@@ -402,7 +336,7 @@ URL:https://tempoclub.es/conciertos/
 END:VEVENT
 BEGIN:VEVENT
 UID:marvin-20270117@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270117T163000Z
 DTEND:20270117T183000Z
 SUMMARY:The Jazz Room: Tribute to Marvin Gaye
@@ -413,7 +347,7 @@ URL:https://clubgre2jazz.com/es/agenda/madrid/soul-funk/
 END:VEVENT
 BEGIN:VEVENT
 UID:piano-20270117@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270117T180000Z
 DTEND:20270117T200000Z
 SUMMARY:Piano Jazz Café de la Ópera
@@ -424,7 +358,7 @@ URL:https://www.lasgafasdemike.com/conciertos/madrid/jazz-blues
 END:VEVENT
 BEGIN:VEVENT
 UID:dynamite-shakers-20270119@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270119T190000Z
 DTEND:20270119T210000Z
 SUMMARY:Dynamite Shakers
@@ -436,7 +370,7 @@ URL:https://salaelsol.com/eventos/dynamite-shakers/
 END:VEVENT
 BEGIN:VEVENT
 UID:pink-stones-restos-20270120@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270120T190000Z
 DTEND:20270120T210000Z
 SUMMARY:The Pink Stones + Restos
@@ -447,7 +381,7 @@ URL:https://salaelsol.com/eventos/the-pink-stones-restos/
 END:VEVENT
 BEGIN:VEVENT
 UID:balthvs-20270120@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270120T193000Z
 DTEND:20270120T213000Z
 SUMMARY:BALTHVS
@@ -458,7 +392,7 @@ URL:https://clubgre2jazz.com/es/agenda/madrid/soul-funk/
 END:VEVENT
 BEGIN:VEVENT
 UID:piano-20270121@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270121T180000Z
 DTEND:20270121T200000Z
 SUMMARY:Piano Jazz Café de la Ópera
@@ -469,7 +403,7 @@ URL:https://www.lasgafasdemike.com/conciertos/madrid/jazz-blues
 END:VEVENT
 BEGIN:VEVENT
 UID:german-salto-20270121@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270121T193000Z
 DTEND:20270121T213000Z
 SUMMARY:Germán Salto
@@ -480,7 +414,7 @@ URL:https://salaelsol.com/eventos/german-salto-inverfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-black-birds-20270121@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270121T200000Z
 DTEND:20270121T220000Z
 SUMMARY:The Black Birds
@@ -490,8 +424,19 @@ DESCRIPTION:Rock · blues rock · rock sureño · Consultar fuente · https
 URL:https://www.funhousemusicbar.com/conciertos/the-black-birds/
 END:VEVENT
 BEGIN:VEVENT
+UID:hrndz-20270122@madridenvivo
+DTSTAMP:20261228T103925Z
+DTSTART:20270122T193000Z
+DTEND:20270122T213000Z
+SUMMARY:HRNDZ
+LOCATION:Fun House\, Madrid
+DESCRIPTION:Rock · power pop · 15\,60 € anunciado · https://www.funhou
+ semusicbar.com/conciertos/hrndz-3/
+URL:https://www.funhousemusicbar.com/conciertos/hrndz-3/
+END:VEVENT
+BEGIN:VEVENT
 UID:clarence-20270122@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270122T210000Z
 DTEND:20270122T230000Z
 SUMMARY:Clarence Bekker Band
@@ -504,7 +449,7 @@ URL:https://salaclamores.es/eventos/clarence-bekker-band-soul-funk-clamores
 END:VEVENT
 BEGIN:VEVENT
 UID:enemies-20270123@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270123T190000Z
 DTEND:20270123T210000Z
 SUMMARY:Los Enemigos
@@ -515,7 +460,7 @@ URL:https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage
 END:VEVENT
 BEGIN:VEVENT
 UID:nat-simons-20270123@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270123T193000Z
 DTEND:20270123T213000Z
 SUMMARY:Nat Simons
@@ -526,7 +471,7 @@ URL:https://salaelsol.com/eventos/nat-simons-inverfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:smooth-20270123@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270123T203000Z
 DTEND:20270123T223000Z
 SUMMARY:Smooth Beans
@@ -536,8 +481,19 @@ DESCRIPTION:Rocksteady · ska · reggae · 10 € · https://quientoca.es/c
 URL:https://quientoca.es/concierto/6115-smooth-beans
 END:VEVENT
 BEGIN:VEVENT
+UID:cuica-wild-suzie-20270124@madridenvivo
+DTSTAMP:20261228T103925Z
+DTSTART:20270124T120000Z
+DTEND:20270124T140000Z
+SUMMARY:Cuica + Wild Suzie
+LOCATION:Fun House\, Madrid
+DESCRIPTION:Blues rock · roots rock · 10 € · https://www.funhousemusic
+ bar.com/conciertos/cuica-wild-suzie/
+URL:https://www.funhousemusicbar.com/conciertos/cuica-wild-suzie/
+END:VEVENT
+BEGIN:VEVENT
 UID:young-fresh-fellows-20270126@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270126T203000Z
 DTEND:20270126T223000Z
 SUMMARY:Young Fresh Fellows
@@ -548,7 +504,7 @@ URL:https://img.mutick.com/e/momentazos-young-fresh-fellows-en-madrid
 END:VEVENT
 BEGIN:VEVENT
 UID:kalahari-20270128@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270128T193000Z
 DTEND:20270128T213000Z
 SUMMARY:Los Kalahari: El legado de Siniestro Total
@@ -559,7 +515,7 @@ URL:https://www.mobydickclub.com/loskalahari28enero2027.php
 END:VEVENT
 BEGIN:VEVENT
 UID:nikis-pradera-20270129@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270129T193000Z
 DTEND:20270129T213000Z
 SUMMARY:Los Nikis de la Pradera
@@ -570,7 +526,7 @@ URL:https://salaelsol.com/eventos/los-nikis-de-la-pradera-inverfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:valmaseda-ayer-20270129@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270129T200000Z
 DTEND:20270129T220000Z
 SUMMARY:Valmaseda + Ayer
@@ -581,7 +537,7 @@ URL:https://www.mobydickclub.com/programacion.php
 END:VEVENT
 BEGIN:VEVENT
 UID:mauro-the-mob-protein-girl-the-muscle-boys-20270129@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270129T200000Z
 DTEND:20270129T220000Z
 SUMMARY:Mauro & the Mob + Protein Girl & the Muscle Boys
@@ -592,7 +548,7 @@ URL:https://www.funhousemusicbar.com/conciertos/
 END:VEVENT
 BEGIN:VEVENT
 UID:vereas-godfather-20270129@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270129T213000Z
 DTEND:20270129T233000Z
 SUMMARY:Verea
@@ -604,7 +560,7 @@ URL:https://logiticket.com/artista/concierto-de-verea-en-madrid-sala-the-go
 END:VEVENT
 BEGIN:VEVENT
 UID:fito-20270130@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Fito & Fitipaldis
@@ -615,7 +571,7 @@ URL:https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage
 END:VEVENT
 BEGIN:VEVENT
 UID:prince-daddy-yawners-20270130@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270130T183000Z
 DTEND:20270130T203000Z
 SUMMARY:Prince Daddy & The Hyena + Yawners
@@ -626,7 +582,7 @@ URL:https://salaelsol.com/events/categories/conciertos/?pno=2
 END:VEVENT
 BEGIN:VEVENT
 UID:castor-head-silver-wings-20270130@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270130T193000Z
 DTEND:20270130T213000Z
 SUMMARY:Castor Head + The Silver Wings
@@ -639,7 +595,7 @@ URL:https://www.funhousemusicbar.com/conciertos/castor-head-the-silver-wing
 END:VEVENT
 BEGIN:VEVENT
 UID:soulift-20270130@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270130T210000Z
 DTEND:20270130T230000Z
 SUMMARY:Soulift
@@ -650,7 +606,7 @@ URL:https://www.giggy.es/madrid/conciertos/soul
 END:VEVENT
 BEGIN:VEVENT
 UID:fito-20270131@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Fito & Fitipaldis
@@ -661,7 +617,7 @@ URL:https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage
 END:VEVENT
 BEGIN:VEVENT
 UID:baloncesto-20270131@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270131T183000Z
 DTEND:20270131T203000Z
 SUMMARY:Baloncesto
@@ -672,7 +628,7 @@ URL:https://salaelsol.com/eventos/baloncesto-inverfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:fito-20270202@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Fito & Fitipaldis
@@ -683,7 +639,7 @@ URL:https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage
 END:VEVENT
 BEGIN:VEVENT
 UID:fito-20270203@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Fito & Fitipaldis
@@ -694,7 +650,7 @@ URL:https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage
 END:VEVENT
 BEGIN:VEVENT
 UID:r-de-rumba-porcel-funk-experience-20270204@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270204T193000Z
 DTEND:20270204T213000Z
 SUMMARY:R de Rumba & Porcel – Funk Experience
@@ -705,7 +661,7 @@ URL:https://salaelsol.com/eventos/r-de-rumba-porcel-inverfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:quinto-diario-20270205@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270205T193000Z
 DTEND:20270205T213000Z
 SUMMARY:Quinto Diario
@@ -716,7 +672,7 @@ URL:https://salaelsol.com/eventos/quinto-diario-inverfest/
 END:VEVENT
 BEGIN:VEVENT
 UID:puñodragon-20270207@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270207T190000Z
 DTEND:20270207T210000Z
 SUMMARY:Puño Dragón
@@ -727,7 +683,7 @@ URL:https://conciertos.club/madrid/conciertos/estilos/rock-rock-alternativo
 END:VEVENT
 BEGIN:VEVENT
 UID:steepwater-20270210@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270210T194500Z
 DTEND:20270210T214500Z
 SUMMARY:The Steepwater Band [CANCELADO — gira española anulada por el pr
@@ -740,7 +696,7 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:mujeres-20270211@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270211T183000Z
 DTEND:20270211T203000Z
 SUMMARY:Mujeres
@@ -751,7 +707,7 @@ URL:https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage
 END:VEVENT
 BEGIN:VEVENT
 UID:ultimo-vecino-20270212@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270212T190000Z
 DTEND:20270212T210000Z
 SUMMARY:El Último Vecino
@@ -761,8 +717,19 @@ DESCRIPTION:Post-punk · new wave · indie rock · 18\,92 € · https://sa
 URL:https://salaelsol.com/eventos/el-ultimo-vecino-mazo/
 END:VEVENT
 BEGIN:VEVENT
+UID:pinpilinpussies-20270212@madridenvivo
+DTSTAMP:20261228T103925Z
+DTSTART:20270212T190000Z
+DTEND:20270212T210000Z
+SUMMARY:Pinpilinpussies
+LOCATION:Sala B\, Madrid
+DESCRIPTION:Garage pop · post-punk · Consultar fuente · https://www.sala
+ bmadrid.com/conciertos/
+URL:https://www.salabmadrid.com/conciertos/
+END:VEVENT
+BEGIN:VEVENT
 UID:nastys-20270213@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270213T190000Z
 DTEND:20270213T210000Z
 SUMMARY:Los Nastys
@@ -773,7 +740,7 @@ URL:https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage
 END:VEVENT
 BEGIN:VEVENT
 UID:negativos-20270213@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270213T200000Z
 DTEND:20270213T220000Z
 SUMMARY:Los Negativos
@@ -785,7 +752,7 @@ URL:https://cervezencuando.com/comprar-entradas/los-negativos-sala-el-sol-m
 END:VEVENT
 BEGIN:VEVENT
 UID:diosmediante-20270213@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270213T210000Z
 DTEND:20270213T230000Z
 SUMMARY:diosmediante
@@ -796,7 +763,7 @@ URL:https://www.funhousemusicbar.com/conciertos/diosmediante/
 END:VEVENT
 BEGIN:VEVENT
 UID:jacobbanks-20270214@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270214T193000Z
 DTEND:20270214T213000Z
 SUMMARY:Jacob Banks
@@ -807,7 +774,7 @@ URL:https://www.giggy.es/madrid/conciertos/soul
 END:VEVENT
 BEGIN:VEVENT
 UID:seunkuti-20270215@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270215T193000Z
 DTEND:20270215T213000Z
 SUMMARY:Seun Kuti
@@ -818,7 +785,7 @@ URL:https://www.giggy.es/madrid/conciertos/soul
 END:VEVENT
 BEGIN:VEVENT
 UID:it-it-anita-terrestre-20270216@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270216T200000Z
 DTEND:20270216T220000Z
 SUMMARY:It It Anita + Terrestre
@@ -830,7 +797,7 @@ URL:https://www.songkick.com/concerts/43555785-it-it-anita-at-wurlitzer-bal
 END:VEVENT
 BEGIN:VEVENT
 UID:deniz-tek-20270218@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270218T193000Z
 DTEND:20270218T213000Z
 SUMMARY:Deniz Tek
@@ -841,7 +808,7 @@ URL:https://www.funhousemusicbar.com/conciertos/
 END:VEVENT
 BEGIN:VEVENT
 UID:jose-insaciable-coringas-20270219@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270219T190000Z
 DTEND:20270219T210000Z
 SUMMARY:Jose Insaciable y Los Coringas
@@ -852,7 +819,7 @@ URL:https://www.funhousemusicbar.com/conciertos/
 END:VEVENT
 BEGIN:VEVENT
 UID:monsters-20270221@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270221T180000Z
 DTEND:20270221T200000Z
 SUMMARY:The Monsters
@@ -863,7 +830,7 @@ URL:https://www.themonsters.ch/shows/
 END:VEVENT
 BEGIN:VEVENT
 UID:motown-20270222@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270222T200000Z
 DTEND:20270222T220000Z
 SUMMARY:El Sonido de Motown
@@ -874,7 +841,7 @@ URL:https://www.giggy.es/madrid/conciertos/soul
 END:VEVENT
 BEGIN:VEVENT
 UID:winona-riders-20270223@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270223T190000Z
 DTEND:20270223T210000Z
 SUMMARY:Winona Riders
@@ -885,7 +852,7 @@ URL:https://www.esmadrid.com/agenda/winona-riders-sala-sol
 END:VEVENT
 BEGIN:VEVENT
 UID:dirtyhoney-20270226@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270226T193000Z
 DTEND:20270226T213000Z
 SUMMARY:Dirty Honey
@@ -897,7 +864,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:de-las-canciones-infinitas-homenaje-a-supersubmarina-20270302@madridenv
  ivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270302T193000Z
 DTEND:20270302T213000Z
 SUMMARY:De las canciones infinitas · homenaje a Supersubmarina [AGOTADO]
@@ -909,8 +876,19 @@ URL:https://www.movistararena.es/programacion/evento/supersubmarina-el-desp
  ertar-de-los-bichos/2-3-2027/20%3A30/informacion
 END:VEVENT
 BEGIN:VEVENT
+UID:comic-sans-20270305@madridenvivo
+DTSTAMP:20261228T103925Z
+DTSTART:20270305T190000Z
+DTEND:20270305T210000Z
+SUMMARY:Comic Sans
+LOCATION:Sala B\, Madrid
+DESCRIPTION:Indie rock · pop punk · Consultar fuente · https://www.salab
+ madrid.com/conciertos/
+URL:https://www.salabmadrid.com/conciertos/
+END:VEVENT
+BEGIN:VEVENT
 UID:butcherbrown-20270307@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270307T193000Z
 DTEND:20270307T213000Z
 SUMMARY:Butcher Brown
@@ -921,7 +899,7 @@ URL:https://quientoca.es/
 END:VEVENT
 BEGIN:VEVENT
 UID:anaiis-20270309@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270309T180000Z
 DTEND:20270309T200000Z
 SUMMARY:anaiis
@@ -932,7 +910,7 @@ URL:https://www.giggy.es/madrid/conciertos/soul
 END:VEVENT
 BEGIN:VEVENT
 UID:royalblood-20270309@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270309T200000Z
 DTEND:20270309T220000Z
 SUMMARY:Royal Blood
@@ -943,7 +921,7 @@ URL:https://conciertos.club/madrid/conciertos/estilos/rock-rock-alternativo
 END:VEVENT
 BEGIN:VEVENT
 UID:warning-20270309@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270309T200000Z
 DTEND:20270309T220000Z
 SUMMARY:The Warning
@@ -954,7 +932,7 @@ URL:https://conciertos.club/madrid/conciertos/estilos/rock-rock-alternativo
 END:VEVENT
 BEGIN:VEVENT
 UID:brioles-20270313@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270313T170000Z
 DTEND:20270313T190000Z
 SUMMARY:Brioles
@@ -965,7 +943,7 @@ URL:https://www.funhousemusicbar.com/conciertos/
 END:VEVENT
 BEGIN:VEVENT
 UID:zeamays-20270313@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270313T200000Z
 DTEND:20270313T220000Z
 SUMMARY:Zea Mays
@@ -976,7 +954,7 @@ URL:https://conciertos.club/madrid/conciertos/estilos/rock-rock-alternativo
 END:VEVENT
 BEGIN:VEVENT
 UID:kaleo-20270314@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270314T200000Z
 DTEND:20270314T220000Z
 SUMMARY:Kaleo
@@ -987,7 +965,7 @@ URL:https://conciertos.club/madrid/conciertos/estilos/rock-rock-alternativo
 END:VEVENT
 BEGIN:VEVENT
 UID:vargas-20270319@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270319T200000Z
 DTEND:20270319T220000Z
 SUMMARY:Vargas Blues Band
@@ -997,7 +975,7 @@ URL:https://quientoca.es/
 END:VEVENT
 BEGIN:VEVENT
 UID:acontrablues-20270319@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270319T210000Z
 DTEND:20270319T230000Z
 SUMMARY:A Contra Blues: 20º aniversario
@@ -1008,7 +986,7 @@ URL:https://clubgre2jazz.com/es/agenda/madrid/soul-funk/
 END:VEVENT
 BEGIN:VEVENT
 UID:motoharu-okamura-20270320@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270320T170000Z
 DTEND:20270320T190000Z
 SUMMARY:Motoharu Okamura
@@ -1019,7 +997,7 @@ URL:https://www.funhousemusicbar.com/conciertos/motoharu-okamura/
 END:VEVENT
 BEGIN:VEVENT
 UID:marvin-20270321@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270321T163000Z
 DTEND:20270321T183000Z
 SUMMARY:The Jazz Room: Tribute to Marvin Gaye
@@ -1029,8 +1007,19 @@ DESCRIPTION:Soul clásico · Motown · Consultar fuente · https://clubgre2
 URL:https://clubgre2jazz.com/es/agenda/madrid/soul-funk/
 END:VEVENT
 BEGIN:VEVENT
+UID:martin-mcaloon-20270401@madridenvivo
+DTSTAMP:20261228T103925Z
+DTSTART:20270401T190000Z
+DTEND:20270401T210000Z
+SUMMARY:Martin McAloon
+LOCATION:Moby Dick Club\, Madrid
+DESCRIPTION:Pop rock · jangle pop · 24\,50 € anticipada / 25 € taquil
+ la · https://www.mobydickclub.com/martinmcaloon1abril2027.php
+URL:https://www.mobydickclub.com/martinmcaloon1abril2027.php
+END:VEVENT
+BEGIN:VEVENT
 UID:las-edades-dificiles-20270402@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270402T183000Z
 DTEND:20270402T203000Z
 SUMMARY:Las Edades Difíciles
@@ -1041,7 +1030,7 @@ URL:https://salaelsol.com/eventos/las-edades-dificiles/
 END:VEVENT
 BEGIN:VEVENT
 UID:wasabicru-20270403@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270403T200000Z
 DTEND:20270403T220000Z
 SUMMARY:Wasabi Cru
@@ -1052,7 +1041,7 @@ URL:https://www.giggy.es/madrid/conciertos/soul
 END:VEVENT
 BEGIN:VEVENT
 UID:palayeroyale-20270405@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270405T190000Z
 DTEND:20270405T210000Z
 SUMMARY:Palaye Royale
@@ -1063,7 +1052,7 @@ URL:https://conciertos.club/madrid/conciertos/estilos/rock-rock-alternativo
 END:VEVENT
 BEGIN:VEVENT
 UID:jake-bugg-20270406@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270406T183000Z
 DTEND:20270406T203000Z
 SUMMARY:Jake Bugg
@@ -1074,7 +1063,7 @@ URL:https://teatroeslava.com/conciertos/jake-bugg-en-madrid/
 END:VEVENT
 BEGIN:VEVENT
 UID:simple-minds-level-42-20270407@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270407T190000Z
 DTEND:20270407T210000Z
 SUMMARY:Simple Minds + Level 42
@@ -1085,7 +1074,7 @@ URL:https://www.doctormusic.com/concierto-2027-simple-minds
 END:VEVENT
 BEGIN:VEVENT
 UID:the-james-hunter-six-20270408@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270408T183000Z
 DTEND:20270408T203000Z
 SUMMARY:The James Hunter Six
@@ -1096,7 +1085,7 @@ URL:https://feverup.com/m/868114
 END:VEVENT
 BEGIN:VEVENT
 UID:nextmovement-20270409@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270409T200000Z
 DTEND:20270409T220000Z
 SUMMARY:The Next Movement
@@ -1107,7 +1096,7 @@ URL:https://www.giggy.es/madrid/conciertos/soul
 END:VEVENT
 BEGIN:VEVENT
 UID:gocactus-20270410@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270410T190000Z
 DTEND:20270410T210000Z
 SUMMARY:Go Cactus
@@ -1118,7 +1107,7 @@ URL:https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage
 END:VEVENT
 BEGIN:VEVENT
 UID:knives-20270414@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270414T183000Z
 DTEND:20270414T203000Z
 SUMMARY:Knives
@@ -1128,8 +1117,19 @@ DESCRIPTION:Post-punk · noise rock · hardcore · 22\,46 € · https://re
 URL:https://republico.app/madrid/evento/knives-b773
 END:VEVENT
 BEGIN:VEVENT
+UID:kula-shaker-20270416@madridenvivo
+DTSTAMP:20261228T103925Z
+DTSTART:20270416T183000Z
+DTEND:20270416T203000Z
+SUMMARY:Kula Shaker
+LOCATION:Sala Wagon\, Madrid
+DESCRIPTION:Britpop · rock psicodélico · 39 € · https://www.ticketmas
+ ter.es/event/kula-shaker-entradas/1657833296
+URL:https://www.ticketmaster.es/event/kula-shaker-entradas/1657833296
+END:VEVENT
+BEGIN:VEVENT
 UID:mercromina-20270417@madridenvivo
-DTSTAMP:20261222T090511Z
+DTSTAMP:20261228T103925Z
 DTSTART:20270417T190000Z
 DTEND:20270417T210000Z
 SUMMARY:Mercromina
@@ -1137,5 +1137,27 @@ LOCATION:Sala Copérnico\, Madrid
 DESCRIPTION:Indie rock · rock alternativo · Consultar fuente · https://w
  ww.entradas.com/event/mercromina-sala-copernico-22317090/
 URL:https://www.entradas.com/event/mercromina-sala-copernico-22317090/
+END:VEVENT
+BEGIN:VEVENT
+UID:warhaus-20270421@madridenvivo
+DTSTAMP:20261228T103925Z
+DTSTART:20270421T183000Z
+DTEND:20270421T203000Z
+SUMMARY:Warhaus
+LOCATION:Sala But\, Madrid
+DESCRIPTION:Indie rock · pop alternativo · 30\,20 € · https://www.entr
+ adas.com/event/warhaus-sala-but-22061081/
+URL:https://www.entradas.com/event/warhaus-sala-but-22061081/
+END:VEVENT
+BEGIN:VEVENT
+UID:el-inquilino-comunista-20270423@madridenvivo
+DTSTAMP:20261228T103925Z
+DTSTART:20270423T180000Z
+DTEND:20270423T200000Z
+SUMMARY:El Inquilino Comunista
+LOCATION:Sala B\, Madrid
+DESCRIPTION:Indie rock · noise pop · Consultar fuente · https://www.sala
+ bmadrid.com/conciertos/
+URL:https://www.salabmadrid.com/conciertos/
 END:VEVENT
 END:VCALENDAR
