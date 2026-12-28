@@ -1,111 +1,6 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-28",
   "events": [
-    {
-      "id": "los-divorciados-20261222",
-      "artist": "Los Divorciados",
-      "date": "2026-12-22",
-      "time": "20:30",
-      "venue": "Fun House",
-      "genre": "Rock and roll",
-      "family": "Rock · Garage",
-      "price": "8 €",
-      "status": "",
-      "image": "https://www.funhousemusicbar.com/wp-content/uploads/2026/12/Sin-titulo-1-20.jpg",
-      "source": "https://www.funhousemusicbar.com/conciertos/los-divorciados/",
-      "ticketSearch": "Los Divorciados Fun House Madrid 2026-12-22",
-      "imageSource": "https://www.funhousemusicbar.com/conciertos/los-divorciados/"
-    },
-    {
-      "id": "yodiablo-20261223",
-      "artist": "Yo Diablo",
-      "date": "2026-12-23",
-      "time": "20:30",
-      "venue": "El Sol",
-      "genre": "Rock and roll · garage rock",
-      "family": "Rock · Garage",
-      "price": "13,48 €",
-      "status": "",
-      "image": "https://f4.bcbits.com/img/0039661557_10.jpg",
-      "source": "https://conciertos.club/madrid/conciertos/estilos/rock-and-roll-garage",
-      "ticketSearch": "Yo Diablo El Sol Madrid 2026-12-23 entradas",
-      "imageSource": "https://yodiablo.bandcamp.com/music"
-    },
-    {
-      "id": "frankenstein-20261226-2000",
-      "artist": "Fundación Francisco Frankenstein (primer pase)",
-      "date": "2026-12-26",
-      "time": "20:00",
-      "venue": "Fun House",
-      "genre": "Punk rock · garage · surf rock",
-      "family": "Rock · Garage · Punk",
-      "price": "15 €",
-      "status": "",
-      "image": "https://www.funhousemusicbar.com/wp-content/uploads/2026/12/Sin-titulo-1-1.jpg",
-      "source": "https://www.funhousemusicbar.com/conciertos/",
-      "ticketSearch": "Fundación Francisco Frankenstein (primer pase) Fun House Madrid 2026-12-26 entradas",
-      "imageSource": "https://www.funhousemusicbar.com/conciertos/"
-    },
-    {
-      "id": "frankenstein-20261226-2230",
-      "artist": "Fundación Francisco Frankenstein (segundo pase)",
-      "date": "2026-12-26",
-      "time": "22:30",
-      "venue": "Fun House",
-      "genre": "Punk rock · garage · surf rock",
-      "family": "Rock · Garage · Punk",
-      "price": "15 €",
-      "status": "",
-      "image": "https://www.funhousemusicbar.com/wp-content/uploads/2026/12/Sin-titulo-1-1.jpg",
-      "source": "https://www.funhousemusicbar.com/conciertos/",
-      "ticketSearch": "Fundación Francisco Frankenstein (segundo pase) Fun House Madrid 2026-12-26 entradas",
-      "imageSource": "https://www.funhousemusicbar.com/conciertos/"
-    },
-    {
-      "id": "martin-tn-chsx-20261227",
-      "artist": "Martin TN Solo + CHSX",
-      "date": "2026-12-27",
-      "time": "12:30",
-      "venue": "Fun House",
-      "genre": "Rock · punk · jazz-soul",
-      "family": "Rock · Punk · Soul",
-      "price": "8 €",
-      "status": "",
-      "image": "https://www.funhousemusicbar.com/wp-content/uploads/2026/12/Sin-titulo-1.jpg",
-      "source": "https://www.funhousemusicbar.com/conciertos/",
-      "ticketSearch": "Martin TN Solo + CHSX Fun House Madrid 2026-12-27 entradas",
-      "imageSource": "https://www.funhousemusicbar.com/conciertos/"
-    },
-    {
-      "id": "piano-20261227",
-      "artist": "Piano Jazz Café de la Ópera",
-      "date": "2026-12-27",
-      "time": "19:00",
-      "venue": "Café de la Ópera",
-      "genre": "Jazz vocal · piano jazz",
-      "family": "Jazz",
-      "price": "Consultar fuente",
-      "status": "",
-      "image": "https://www.elcafedelaopera.com/wp-content/uploads/2025/03/Noches-de-Piano-Jazz.jpg",
-      "source": "https://www.lasgafasdemike.com/conciertos/madrid/jazz-blues",
-      "ticketSearch": "Piano Jazz Café de la Ópera Café de la Ópera Madrid 2026-12-27 entradas",
-      "imageSource": "https://www.elcafedelaopera.com/en/proposals/"
-    },
-    {
-      "id": "newrb-20261227",
-      "artist": "The New R&B Collective Plays George Benson",
-      "date": "2026-12-27",
-      "time": "20:00",
-      "venue": "Tempo Club",
-      "genre": "R&B · soul · jazz",
-      "family": "Soul · R&B · Jazz",
-      "price": "Consultar fuente",
-      "status": "",
-      "image": "https://i.guim.co.uk/img/media/dbf1627d0d8943d8a76cd44b98c32c102d1984ff/0_141_1238_743/master/1238.jpg?auto=format&fit=crop&height=1200&quality=85&s=838ef84dbaf8ce5b25d90de9a401dd4f&width=1200",
-      "source": "https://www.giggy.es/madrid/conciertos/soul",
-      "ticketSearch": "The New R&B Collective Plays George Benson Tempo Club Madrid 2026-12-27 entradas",
-      "imageSource": "https://www.theguardian.com/music/2022/may/09/george-benson-honest-playlist"
-    },
     {
       "id": "fer-cabildo-riffmakers-20261229",
       "artist": "Fer Cabildo & Los Riffmakers",
@@ -451,6 +346,21 @@
       "imageSource": "https://salaelsol.com/eventos/casino-dinosaurio-meteorito-inverfest/"
     },
     {
+      "id": "black-maracas-call-me-20270114",
+      "artist": "Black Maracas + Call Me",
+      "date": "2027-01-14",
+      "time": "20:30",
+      "venue": "Fun House",
+      "genre": "Garage rock · blues · post-punk",
+      "family": "Rock · Garage",
+      "price": "8 € taquilla",
+      "status": "",
+      "source": "https://www.funhousemusicbar.com/conciertos/black-maracas-call-me/",
+      "image": "https://www.funhousemusicbar.com/wp-content/uploads/2026/12/Sin-titulo-1-28.jpg",
+      "ticketSearch": "Black Maracas + Call Me Fun House Madrid 2027-01-14",
+      "imageSource": "https://www.funhousemusicbar.com/conciertos/black-maracas-call-me/"
+    },
+    {
       "id": "motosierras-deltornados-20270115",
       "artist": "Motosierras + Del Tornados",
       "date": "2027-01-15",
@@ -639,10 +549,25 @@
       "family": "Rock · Blues",
       "price": "Consultar fuente",
       "status": "",
-      "image": "https://www.funhousemusicbar.com/wp-content/uploads/2026/11/Sin-titulo-1-9.jpg",
+      "image": "https://www.funhousemusicbar.com/wp-content/uploads/2026/12/Sin-titulo-1-27.jpg",
       "source": "https://www.funhousemusicbar.com/conciertos/the-black-birds/",
       "ticketSearch": "The Black Birds Fun House Madrid 2027-01-21",
       "imageSource": "https://www.funhousemusicbar.com/conciertos/the-black-birds/"
+    },
+    {
+      "id": "hrndz-20270122",
+      "artist": "HRNDZ",
+      "date": "2027-01-22",
+      "time": "20:30",
+      "venue": "Fun House",
+      "genre": "Rock · power pop",
+      "family": "Rock · Power pop · Indie",
+      "price": "15,60 € anunciado",
+      "status": "",
+      "source": "https://www.funhousemusicbar.com/conciertos/hrndz-3/",
+      "image": "https://www.funhousemusicbar.com/wp-content/uploads/2026/12/Sin-titulo-1-30.jpg",
+      "ticketSearch": "HRNDZ Fun House Madrid 2027-01-22",
+      "imageSource": "https://www.funhousemusicbar.com/conciertos/hrndz-3/"
     },
     {
       "id": "clarence-20270122",
@@ -703,6 +628,21 @@
       "source": "https://quientoca.es/concierto/6115-smooth-beans",
       "ticketSearch": "Smooth Beans Fun House Madrid 23 enero 2027 entradas",
       "imageSource": "https://liquidatormusic.bandcamp.com/album/keep-talking"
+    },
+    {
+      "id": "cuica-wild-suzie-20270124",
+      "artist": "Cuica + Wild Suzie",
+      "date": "2027-01-24",
+      "time": "13:00",
+      "venue": "Fun House",
+      "genre": "Blues rock · roots rock",
+      "family": "Rock · Roots · Blues",
+      "price": "10 €",
+      "status": "",
+      "source": "https://www.funhousemusicbar.com/conciertos/cuica-wild-suzie/",
+      "image": "https://www.funhousemusicbar.com/wp-content/uploads/2026/12/Sin-titulo-1-25.jpg",
+      "ticketSearch": "Cuica + Wild Suzie Fun House Madrid 2027-01-24",
+      "imageSource": "https://www.funhousemusicbar.com/conciertos/"
     },
     {
       "id": "young-fresh-fellows-20270126",
@@ -1005,6 +945,21 @@
       "imageSource": "https://salaelsol.com/eventos/el-ultimo-vecino-mazo/"
     },
     {
+      "id": "pinpilinpussies-20270212",
+      "artist": "Pinpilinpussies",
+      "date": "2027-02-12",
+      "time": "20:00",
+      "venue": "Sala B",
+      "genre": "Garage pop · post-punk",
+      "family": "Rock · Post-punk",
+      "price": "Consultar fuente",
+      "status": "",
+      "source": "https://www.salabmadrid.com/conciertos/",
+      "image": "https://www.salabmadrid.com/wp-content/uploads/2026/11/w1350-768x1024.avif",
+      "ticketSearch": "Pinpilinpussies Sala B Madrid 2027-02-12",
+      "imageSource": "https://www.salabmadrid.com/conciertos/"
+    },
+    {
       "id": "nastys-20270213",
       "artist": "Los Nastys",
       "date": "2027-02-13",
@@ -1200,6 +1155,21 @@
       "imageSource": "https://www.movistararena.es/programacion/evento/supersubmarina-el-despertar-de-los-bichos/2-3-2027/20%3A30/informacion"
     },
     {
+      "id": "comic-sans-20270305",
+      "artist": "Comic Sans",
+      "date": "2027-03-05",
+      "time": "20:00",
+      "venue": "Sala B",
+      "genre": "Indie rock · pop punk",
+      "family": "Rock · Indie · Punk",
+      "price": "Consultar fuente",
+      "status": "",
+      "source": "https://www.salabmadrid.com/conciertos/",
+      "image": "https://www.salabmadrid.com/wp-content/uploads/2026/12/Retrato-editorial-entre-sillones-de-cuero-819x1024.png",
+      "ticketSearch": "Comic Sans Sala B Madrid 2027-03-05",
+      "imageSource": "https://www.salabmadrid.com/conciertos/"
+    },
+    {
       "id": "butcherbrown-20270307",
       "artist": "Butcher Brown",
       "date": "2027-03-07",
@@ -1365,6 +1335,21 @@
       "imageSource": "https://concerts50.com/es/show/the-jazz-room-tributo-al-soul-in-madrid-tickets-may-31-2026"
     },
     {
+      "id": "martin-mcaloon-20270401",
+      "artist": "Martin McAloon",
+      "date": "2027-04-01",
+      "time": "21:00",
+      "venue": "Moby Dick Club",
+      "genre": "Pop rock · jangle pop",
+      "family": "Rock · Power pop · Indie",
+      "price": "24,50 € anticipada / 25 € taquilla",
+      "status": "",
+      "source": "https://www.mobydickclub.com/martinmcaloon1abril2027.php",
+      "image": "https://static.wixstatic.com/media/c7959a_b456d1535a99452bb36c94362e42717d~mv2.jpg",
+      "ticketSearch": "Martin McAloon Moby Dick Club Madrid 2027-04-01",
+      "imageSource": "https://www.mobydickclub.com/martinmcaloon1abril2027.php"
+    },
+    {
       "id": "las-edades-dificiles-20270402",
       "artist": "Las Edades Difíciles",
       "date": "2027-04-02",
@@ -1500,6 +1485,21 @@
       "imageSource": "https://www.kerrang.com/knives-interview-new-music-glitter-marshall-records-jay-schottlander"
     },
     {
+      "id": "kula-shaker-20270416",
+      "artist": "Kula Shaker",
+      "date": "2027-04-16",
+      "time": "20:30",
+      "venue": "Sala Wagon",
+      "genre": "Britpop · rock psicodélico",
+      "family": "Rock · Indie",
+      "price": "39 €",
+      "status": "",
+      "source": "https://www.ticketmaster.es/event/kula-shaker-entradas/1657833296",
+      "image": "https://ponderosa.it/wp-content/uploads/2022/11/kula-shaker-1660640860.9970381.2560x1440-1110x475.jpg",
+      "ticketSearch": "Kula Shaker Sala Wagon Madrid 2027-04-16",
+      "imageSource": "https://www.ticketmaster.es/event/kula-shaker-entradas/1657833296"
+    },
+    {
       "id": "mercromina-20270417",
       "artist": "Mercromina",
       "date": "2027-04-17",
@@ -1513,6 +1513,36 @@
       "source": "https://www.entradas.com/event/mercromina-sala-copernico-22317090/",
       "ticketSearch": "Mercromina Sala Copérnico Madrid 2027-04-17",
       "imageSource": "https://www.entradas.com/event/mercromina-sala-copernico-22317090/"
+    },
+    {
+      "id": "warhaus-20270421",
+      "artist": "Warhaus",
+      "date": "2027-04-21",
+      "time": "20:30",
+      "venue": "Sala But",
+      "genre": "Indie rock · pop alternativo",
+      "family": "Rock · Indie",
+      "price": "30,20 €",
+      "status": "",
+      "source": "https://www.entradas.com/event/warhaus-sala-but-22061081/",
+      "image": "https://static.wixstatic.com/media/48eb08_5231dbb1a7d84ea0a5c608768ba6940e~mv2.jpg",
+      "ticketSearch": "Warhaus Sala But Madrid 2027-04-21",
+      "imageSource": "https://www.entradas.com/event/warhaus-sala-but-22061081/"
+    },
+    {
+      "id": "el-inquilino-comunista-20270423",
+      "artist": "El Inquilino Comunista",
+      "date": "2027-04-23",
+      "time": "20:00",
+      "venue": "Sala B",
+      "genre": "Indie rock · noise pop",
+      "family": "Rock · Indie",
+      "price": "Consultar fuente",
+      "status": "",
+      "source": "https://www.salabmadrid.com/conciertos/",
+      "image": "https://www.salabmadrid.com/wp-content/uploads/2026/11/SaveClip.App_870005663_18595883278068633_6719448286031397982_n-829x1024.jpg",
+      "ticketSearch": "El Inquilino Comunista Sala B Madrid 2027-04-23",
+      "imageSource": "https://www.salabmadrid.com/conciertos/"
     }
   ]
 }
